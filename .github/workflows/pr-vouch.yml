@@ -24,6 +24,6 @@ jobs:
             contents: "read"
             issues: "write" # to create the labels
             pull-requests: "write" # to apply them
-        uses: "anolilab/workflows/.github/workflows/vouch.yml@e484b4e5e086f12f0f4c02ba62988aed49f69a6d" # v25.0.6
+        uses: "anolilab/workflows/.github/workflows/vouch.yml@09c185d72abc700b81e39f0b6ed2f92f59737868" # v26.0.12
         with:
             target-repo: "anolilab/monorepo-template"
