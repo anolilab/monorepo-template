@@ -28,7 +28,7 @@ jobs:
 
         steps:
             - name: "Harden Runner"
-              uses: "step-security/harden-runner@dc2769abcc0fcfbadfc1df54081c1608579ef6b2" # v2.22.2
+              uses: "step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab" # v2.24.0
               with:
                   egress-policy: "audit"
 
@@ -54,7 +54,7 @@ jobs:
 
             - name: "Setup resources and environment"
               id: "setup"
-              uses: "anolilab/workflows/step/setup@09c185d72abc700b81e39f0b6ed2f92f59737868" # v26.0.12
+              uses: "anolilab/workflows/step/setup@d089595fa18da0c7cfcded56bef11ca353394d38" # v26.0.13
               with:
                   node-version: "18.x"
                   cache-prefix: "semantic-release"
@@ -70,7 +70,7 @@ jobs:
               run: "if [ -d .nx/cache ]; then tar -cf - .nx/cache | lz4 > /tmp/nx_cache.tar.lz4; else echo 'No nx cache to package.'; fi" # compress nx cache
 
             - name: "Upload code coverage to codecov"
-              uses: "anolilab/workflows/step/codecov@09c185d72abc700b81e39f0b6ed2f92f59737868" # v26.0.12
+              uses: "anolilab/workflows/step/codecov@d089595fa18da0c7cfcded56bef11ca353394d38" # v26.0.13
               with:
                   run-lint: "false"
                   codecov-token: "${{ secrets.CODECOV_TOKEN }}"
