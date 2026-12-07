@@ -8,6 +8,6 @@ on: # yamllint disable-line rule:truthy
 
 jobs:
     cleanup-branch-cache:
-        uses: "anolilab/workflows/.github/workflows/cleanup-branch-cache.yml@09c185d72abc700b81e39f0b6ed2f92f59737868" # v26.0.12
+        uses: "anolilab/workflows/.github/workflows/cleanup-branch-cache.yml@d089595fa18da0c7cfcded56bef11ca353394d38" # v26.0.13
         with:
             target-repo: "{{ ORGANIZATIONS }}/{{ REPOSITORY_NAME }}"
