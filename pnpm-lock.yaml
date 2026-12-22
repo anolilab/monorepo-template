@@ -201,16 +201,16 @@ importers:
         version: 10.1.5(@commitlint/cli@21.2.4(conventional-commits-parser@7.1.3)(typescript@7.0.2))(@types/node@25.9.9)(conventional-commits-parser@7.1.3)(typescript@7.0.2)
       '@anolilab/lint-staged-config':
         specifier: ^13.0.1
-        version: 13.0.1(husky@9.1.7)(json5@2.2.3)(jsonc-parser@3.3.1)(lint-staged@17.6.0)(prettier@3.9.10)(secretlint@13.0.7(supports-color@10.2.2))(vitest@5.0.5(@types/node@25.9.9)(vite@8.3.4(@types/node@25.9.9)(jiti@2.7.0)(yaml@2.9.1)))(yaml@2.9.1)
+        version: 13.0.1(husky@9.1.7)(json5@2.2.3)(jsonc-parser@3.3.1)(lint-staged@17.6.0)(prettier@3.9.10)(secretlint@14.1.0(supports-color@9.4.0))(vitest@5.0.5(@types/node@25.9.9)(vite@8.3.4(@types/node@25.9.9)(jiti@2.7.0)(yaml@2.9.1)))(yaml@2.9.1)
       '@anolilab/multi-semantic-release':
         specifier: ^4.6.0
-        version: 4.6.0(json5@2.2.3)(jsonc-parser@3.3.1)(semantic-release@25.0.9(supports-color@10.2.2)(typescript@7.0.2))(supports-color@10.2.2)
+        version: 4.6.0(json5@2.2.3)(jsonc-parser@3.3.1)(semantic-release@25.0.9(supports-color@9.4.0)(typescript@7.0.2))(supports-color@9.4.0)
       '@anolilab/prettier-config':
         specifier: ^10.0.4
         version: 10.0.4(prettier@3.9.10)
       '@anolilab/textlint-config':
         specifier: ^13.0.6
-        version: 13.0.6(supports-color@10.2.2)(textlint@15.8.0(supports-color@10.2.2))
+        version: 13.0.6(supports-color@9.4.0)(textlint@15.8.0(supports-color@9.4.0))
       '@babel/core':
         specifier: ^8.0.7
         version: 8.0.7
@@ -263,11 +263,11 @@ importers:
         specifier: ^6.1.3
         version: 6.1.3
       secretlint:
-        specifier: 13.0.7
-        version: 13.0.7(supports-color@10.2.2)
+        specifier: 14.1.0
+        version: 14.1.0(supports-color@9.4.0)
       semantic-release:
         specifier: ^25.0.9
-        version: 25.0.9(supports-color@10.2.2)(typescript@7.0.2)
+        version: 25.0.9(supports-color@9.4.0)(typescript@7.0.2)
       sort-package-json:
         specifier: ^4.1.0
         version: 4.1.0
@@ -276,7 +276,7 @@ importers:
         version: 21.3.0
       textlint:
         specifier: ^15.8.0
-        version: 15.8.0(supports-color@10.2.2)
+        version: 15.8.0(supports-color@9.4.0)
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -894,46 +894,48 @@ packages:
   '@sec-ant/readable-stream@0.4.1':
     resolution: {integrity: sha512-831qok9r2t8AlxLko40y2ebgSDhenenCatLVeW/uBtnHPyhHOvG0C7TvfgecV+wHzIm5KUICgzmVpWS+IMEAeg==}
 
-  '@secretlint/config-creator@13.0.7':
-    resolution: {integrity: sha512-XIUr0UZfHN5Eb5k3w2Q0DXXFJ2brnOqx6YNaX5eoNdR74gI8d/7Uv5SGfnf345drecGu5QPqeta5VX4PpsG4hQ==}
+  '@secretlint/config-creator@14.1.0':
+    resolution: {integrity: sha512-DezNURfraoE3YmTBsuQ6em2m/535LLAto2aOmxlbjh2fQJxlgYEhgX//Tj4Pk3vUv2piUWhBT+E5yKhs+FcuIw==}
     engines: {node: '>=22.0.0'}
 
-  '@secretlint/config-loader@13.0.7':
-    resolution: {integrity: sha512-0jjO646AnOwTF/iYTfe1EE/tVW2PH/VWRVlCXypffaVHBnJOP6yprL4WCjrQs9h4XUfbQgGmX+86I0MkQ5pebA==}
+  '@secretlint/config-loader@14.1.0':
+    resolution: {integrity: sha512-vlLI99gcvd6mqRovXrqqBvLp6PU5FoDNt5v5H1ctW+henXvys7dkLOvLFNwxJj0s5Hg7FgwB2zL7Yw6RKvabIg==}
     engines: {node: '>=22.0.0'}
 
-  '@secretlint/core@13.0.7':
-    resolution: {integrity: sha512-IcOR87MpNjp/WTO7bVMsIj3qkhVD+Qr/oNaA0Xl4Ok1LqG4bjXu5RjiY0Kid70BoR9eCJgkoq5gNHDGXPx+o1g==}
+  '@secretlint/core@14.1.0':
+    resolution: {integrity: sha512-K5fi9/LdFKL9M/sldhIGRUKZrhRWOTO/ARSqgjFzmQS+PX4yI4Is3jZzm+wpQXZZxr/5C9EnOtrNV0QartbEvg==}
     engines: {node: '>=22.0.0'}
 
-  '@secretlint/formatter@13.0.7':
-    resolution: {integrity: sha512-oBrQzDgAOK5j0/uT0oWS8CaPkhf8E52+rfs0oTeBtcr9eKRjq9pFumnDBGi4Vnzg8OOpyt4vdthQRGD9KAbDSQ==}
+  '@secretlint/formatter@14.1.0':
+    resolution: {integrity: sha512-kIxSy5LOpbilbo2KvEJE7Gm8QwGV6l6SJrU52uviM6Hsl5ibKcg85fP3QDILokIfCeFcFf1TZmR9OASo+ZnkwQ==}
     engines: {node: '>=22.0.0'}
 
-  '@secretlint/node@13.0.7':
-    resolution: {integrity: sha512-8uMw20Ppf1aawhL5h0zELRb2+fHnrkQqj6VrL9EWQ70s7MAouieJxc4XtCnWjlqjC7d1l8sQnNC+hj0a0744dw==}
+  '@secretlint/node@14.1.0':
+    resolution: {integrity: sha512-icQIvH6qTwM6ETqBgcvCrbTiglsD64VhXKfNx3cgRCNpx/arM3pDPVQHS1HpP+zY3/P0XDIIBzpxnCg0B7XikA==}
     engines: {node: '>=22.0.0'}
 
-  '@secretlint/profiler@13.0.7':
-    resolution: {integrity: sha512-srhOnrrS8u6vkje+YhYZXoXXwgwZlt60x5q9C2vDjPHfkQcEXMXNDdtX7Dx1Bkw7GKuCNIn+3R5AEOphHikQ/Q==}
+  '@secretlint/profiler@14.1.0':
+    resolution: {integrity: sha512-TWia4qNyW3aUTR5nMcGhu3tc7qFHMBA9U16PB/sCCqZwuuc8tyvggqRNiPr/FUOzFCZsnCwL69tu8k5z+O9svQ==}
+    engines: {node: '>=22.0.0'}
 
-  '@secretlint/resolver@13.0.7':
-    resolution: {integrity: sha512-Ru3qBQqfi9s/uazHiVcyAvlQuq3X8q/8eXNqacZ0r/DvWtjb2JBBhIjzx/RrbfJhlsd5yjsrE6C1/Q710Em1Hw==}
+  '@secretlint/resolver@14.1.0':
+    resolution: {integrity: sha512-R8dVmWYFnNg1U8IG1zb96LgCegBf5kC62jQcH73ZzeW9l8Wgs5XgVr2T86A5S7jv7de2wKtHsYZx4hZ6H2mmSw==}
+    engines: {node: '>=22.0.0'}
 
   '@secretlint/secretlint-rule-preset-recommend@13.0.7':
     resolution: {integrity: sha512-hfdYra+ZB6RmviEApxeL/YCx4ovBtpj0d9c+uhlCZaCikObjb8Sb8yqBN6g8/9tt7qD7LXGE3k9RtVvGK1fNVw==}
     engines: {node: '>=22.0.0'}
 
-  '@secretlint/source-creator@13.0.7':
-    resolution: {integrity: sha512-agf2lHf3f5CRHl7ZSQV2NTx4niPOf9qkLnuowSGoqeWycK5PTuyinlTqp6iq0gQt6TBhvyFu3nKNkXcrB9jWxw==}
+  '@secretlint/source-creator@14.1.0':
+    resolution: {integrity: sha512-YX0CcN+CsXj8LsAu+yzxG2Wfu+lDmiatzgA7MF6SxRGcsNOJPTcTHycDoH/M7lNEzdBgohGlThIosx/KeHH6PQ==}
     engines: {node: '>=22.0.0'}
 
-  '@secretlint/types@13.0.7':
-    resolution: {integrity: sha512-5DI1W8vTjBt5ZSrLXNMCX439f+36fzQLrSGi0JPu1vhBKl3QLxPu/ilPJ5x2Ul7pU3aWUrpRva9mvojSAi4h0A==}
+  '@secretlint/types@14.1.0':
+    resolution: {integrity: sha512-Z4VJk5upfLfanrjDbYwTJN1WK+KmZygoCoi1kvPdfS1KyNsLQIqCBG3ALNJLQV+hhHKD1qD3DfT+RLChaHyXGQ==}
     engines: {node: '>=22.0.0'}
 
-  '@secretlint/walker@13.0.7':
-    resolution: {integrity: sha512-hKCYKPcWO1UF9Q3l3W5NpxOJu3bRk8X+6qOZFe6acChmOpy2L0VMQZsbxaJkmRecZcTNZ2IYMWSAw0e6tn/McQ==}
+  '@secretlint/walker@14.1.0':
+    resolution: {integrity: sha512-kIfmc/eB2xJqc2gezwQPqAtlojfYjHrUzuKTa4BJX0uWnkKtsqnaklIXeJCndLW9LdYKz0/bRWTWud1Xtu+6qw==}
     engines: {node: '>=22.0.0'}
 
   '@semantic-release/commit-analyzer@13.0.1':
@@ -1119,6 +1121,9 @@ packages:
 
   '@textlint/regexp-string-matcher@1.1.1':
     resolution: {integrity: sha512-rrNUCKGKYBrZALotSF8D5A8xD05VHX6kxv0BP805Ig2M73Ha6LK+de31+ZocGm4CO+sikVFYyMCPPJhp7bCXcw==}
+
+  '@textlint/regexp-string-matcher@2.0.4':
+    resolution: {integrity: sha512-wK/RrUO/UsfxKa/Flhu2583n2Om38w4Ds5uh4nMedIX/+wL1uL9FH8vgK9YDlsO4jNkp5LbjTp5XDnQTd1VYPg==}
 
   '@textlint/resolver@15.8.0':
     resolution: {integrity: sha512-E88tzfX3K8Jykk+38aJ9cy8RquD8ABVOPTO2rFEESq0wcg8x6/ypdAS8ZgR7OKiGqlRF0hkO/m5PbQwVfKM3VA==}
@@ -2622,10 +2627,6 @@ packages:
     resolution: {integrity: sha512-EykJT/Q1KjTWctppgIAgfSO0tKVuZUjhgMr17kqTumMl6Afv3EISleU7qZUzoXDFTAHTDC4NOoG/ZxU3EvlMPQ==}
     engines: {node: '>=8'}
 
-  has-flag@5.0.1:
-    resolution: {integrity: sha512-CsNUt5x9LUdx6hnk/E2SZLsDyvfqANZSUq4+D3D8RzDJ2M+HDTIkF60ibS1vHaK55vzgiZw1bEPFG9yH7l33wA==}
-    engines: {node: '>=12'}
-
   has-property-descriptors@1.0.2:
     resolution: {integrity: sha512-55JNKuIW+vq4Ke1BjOTjM2YctQIvCT7GFzHwmfZPGo5wnrgkid0YQtnAleFSqumZm4az3n2BS+erby5ipJdgrg==}
 
@@ -2763,10 +2764,6 @@ packages:
 
   ignore@5.3.2:
     resolution: {integrity: sha512-hsBTNUqQTDwkWtcdYI2i06Y/nUBEsNEDJKjWdigLvegy8kDuJAS8uRlpkkcQpyEXL0Z/pjDy5HBmMjRCJ2gq+g==}
-    engines: {node: '>= 4'}
-
-  ignore@7.0.12:
-    resolution: {integrity: sha512-/8UvqAPU9DGTI9k4mxtf49U37Isfwr8Uts96+SBHIkFxPJnHS0Ew4f00sM4Scd8V8EjM0jUNtVDdv1kPdt35lg==}
     engines: {node: '>= 4'}
 
   ignore@7.0.6:
@@ -4368,6 +4365,9 @@ packages:
   rc-config-loader@4.1.4:
     resolution: {integrity: sha512-3GiwEzklkbXTDp52UR5nT8iXgYAx1V9ZG/kDZT7p60u2GCv2XTwQq4NzinMoMpNtXhmt3WkhYXcj6HH8HdwCEQ==}
 
+  rc-config-loader@4.2.0:
+    resolution: {integrity: sha512-PoQabZw5RBxSW9jJhI1WJ8hpLYCjF4PrkhqkkjXYKRpWTo1cn3ovdXku2spdS79dnD3pT/axXeEUnwbG8qxz9A==}
+
   rc@1.2.8:
     resolution: {integrity: sha512-y3bGgqKj3QBdxLbLkomlohkvsA8gdAiUQlSBJnBhfn+BPxg4bc62d8TcBW15wavDfgexCgccckhcZvywyQYPOw==}
     hasBin: true
@@ -4602,8 +4602,8 @@ packages:
   safer-buffer@2.1.2:
     resolution: {integrity: sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==}
 
-  secretlint@13.0.7:
-    resolution: {integrity: sha512-eWqojzOU+9+fgJgBQ/wR5Agkr3uBwKwWZ7ed3Jol6ZxRIPA+z2kl4t4/qSxbhXauSmE0WJ6qLNIZbAVeq0raiA==}
+  secretlint@14.1.0:
+    resolution: {integrity: sha512-+7k1wy85IS01K4r/lJHEGIijZ3IiyzwzkZDZ0GBxbxhi7mYovfMqju2TADOU2k4kb47t+SLeGbmxDDGGvQeYTQ==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
@@ -4873,10 +4873,6 @@ packages:
     resolution: {integrity: sha512-WHkws2ZflZe41zj6AolvvmaTrWds/VuyeYr9iPVv/oQeaIoVxMKaushfFWpOGDT+GuBrM/sVqF8KUCYQlSSTdQ==}
     engines: {node: '>=18'}
 
-  supports-color@10.2.2:
-    resolution: {integrity: sha512-SS+jx45GF1QjgEXQx4NJZV9ImqmO2NPz5FNsIHrsDjh2YsHnawpan7SNQ1o8NuhrbHZy9AZhIoCUiCeaW/C80g==}
-    engines: {node: '>=18'}
-
   supports-color@5.5.0:
     resolution: {integrity: sha512-QjVjwdXIt408MIiAqCX4oUKsgU2EqAGzs2Ppkm4aQYbjm+ZEWEcW4SfFNTr4uMNZma0ey4f5lgLrkB0aX0QMow==}
     engines: {node: '>=4'}
@@ -4892,10 +4888,6 @@ packages:
   supports-hyperlinks@3.2.0:
     resolution: {integrity: sha512-zFObLMyZeEwzAoKCyu1B91U79K2t7ApXuQfo8OuxwXLDgcKxuwM+YvcbIhm6QWqz7mHUH1TVytR1PwVVjEuMig==}
     engines: {node: '>=14.18'}
-
-  supports-hyperlinks@4.6.0:
-    resolution: {integrity: sha512-FL/q/YePS4tFFTNiBOR+zPk2ZrKheqNtmTJ/9OUZ4e1wKHJofDbGQSmSsxS0XNnabSkqexryCaXGvEKz1vf9UQ==}
-    engines: {node: '>=20'}
 
   supports-preserve-symlinks-flag@1.0.0:
     resolution: {integrity: sha512-ot0WnXS9fgdkgIcePe6RHNk1WA8+muPa6cSjeR3V8K27q9BB1rTE3R1p7Hv0z1ZyAc8s6Vvv8DIyWf681MAt0w==}
@@ -4924,10 +4916,6 @@ packages:
   tempy@3.2.0:
     resolution: {integrity: sha512-d79HhZya5Djd7am0q+W4RTsSU+D/aJzM+4Y4AGJGuGlgM2L6sx5ZvOYTmZjqPhrDrV6xJTtRSm1JCLj6V6LHLQ==}
     engines: {node: '>=14.16'}
-
-  terminal-link@5.0.0:
-    resolution: {integrity: sha512-qFAy10MTMwjzjU8U16YS4YoZD+NQLHzLssFMNqgravjbvIPNiqkGFR4yjhJfmY9R5OFU7+yHxc6y+uGHkKwLRA==}
-    engines: {node: '>=20'}
 
   text-table@0.2.0:
     resolution: {integrity: sha512-N+8UisAXDGk8PFXP4HAzVR9nbfmVJ3zYLAWiTIoqC5v5isinhr+r5uaO8+7r3BMfuNIufIsA7RdpVgacC2cSpw==}
@@ -5666,7 +5654,7 @@ snapshots:
       - conventional-commits-parser
       - typescript
 
-  '@anolilab/lint-staged-config@13.0.1(husky@9.1.7)(json5@2.2.3)(jsonc-parser@3.3.1)(lint-staged@17.6.0)(prettier@3.9.10)(secretlint@13.0.7(supports-color@10.2.2))(vitest@5.0.5(@types/node@25.9.9)(vite@8.3.4(@types/node@25.9.9)(jiti@2.7.0)(yaml@2.9.1)))(yaml@2.9.1)':
+  '@anolilab/lint-staged-config@13.0.1(husky@9.1.7)(json5@2.2.3)(jsonc-parser@3.3.1)(lint-staged@17.6.0)(prettier@3.9.10)(secretlint@14.1.0(supports-color@9.4.0))(vitest@5.0.5(@types/node@25.9.9)(vite@8.3.4(@types/node@25.9.9)(jiti@2.7.0)(yaml@2.9.1)))(yaml@2.9.1)':
     dependencies:
       '@visulima/fs': 5.0.11(json5@2.2.3)(jsonc-parser@3.3.1)(yaml@2.9.1)
       '@visulima/package': 5.0.42(jsonc-parser@3.3.1)
@@ -5676,7 +5664,7 @@ snapshots:
     optionalDependencies:
       lint-staged: 17.6.0
       prettier: 3.9.10
-      secretlint: 13.0.7(supports-color@10.2.2)
+      secretlint: 14.1.0(supports-color@9.4.0)
       vitest: 5.0.5(@types/node@25.9.9)(vite@8.3.4(@types/node@25.9.9)(jiti@2.7.0)(yaml@2.9.1))
     transitivePeerDependencies:
       - ini
@@ -5685,19 +5673,19 @@ snapshots:
       - smol-toml
       - yaml
 
-  '@anolilab/multi-semantic-release@4.6.0(json5@2.2.3)(jsonc-parser@3.3.1)(semantic-release@25.0.9(supports-color@10.2.2)(typescript@7.0.2))(supports-color@10.2.2)':
+  '@anolilab/multi-semantic-release@4.6.0(json5@2.2.3)(jsonc-parser@3.3.1)(semantic-release@25.0.9(supports-color@9.4.0)(typescript@7.0.2))(supports-color@9.4.0)':
     dependencies:
       '@semrel-extra/topo': 1.14.1
       '@visulima/fs': 5.1.0(json5@2.2.3)(jsonc-parser@3.3.1)(yaml@2.9.1)
       '@visulima/path': 3.1.0
       cosmiconfig: 10.0.1
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
       detect-indent: 7.0.2
       execa: 10.2.0
       git-log-parser: 1.2.1
       lodash-es: 4.18.1
       resolve-from: 5.0.0
-      semantic-release: 25.0.9(supports-color@10.2.2)(typescript@7.0.2)
+      semantic-release: 25.0.9(supports-color@9.4.0)(typescript@7.0.2)
       semver: 7.8.5
       signale: 1.4.0
       stream-buffers: 3.0.3
@@ -5714,25 +5702,25 @@ snapshots:
     dependencies:
       prettier: 3.9.10
 
-  '@anolilab/textlint-config@13.0.6(supports-color@10.2.2)(textlint@15.8.0(supports-color@10.2.2))':
+  '@anolilab/textlint-config@13.0.6(supports-color@9.4.0)(textlint@15.8.0(supports-color@9.4.0))':
     dependencies:
       '@textlint-rule/textlint-rule-no-invalid-control-character': 3.0.0
       '@textlint-rule/textlint-rule-no-unmatched-pair': 2.0.4
       '@textlint-rule/textlint-rule-preset-google': 0.1.2
       '@textlint/ast-node-types': 15.8.0
       '@textlint/types': 15.8.0
-      textlint: 15.8.0(supports-color@10.2.2)
+      textlint: 15.8.0(supports-color@9.4.0)
       textlint-filter-rule-comments: 1.3.0
       textlint-rule-abbr-within-parentheses: 1.0.2
-      textlint-rule-alex: 5.0.0(supports-color@10.2.2)
+      textlint-rule-alex: 5.0.0(supports-color@9.4.0)
       textlint-rule-apostrophe: 3.0.0
       textlint-rule-common-misspellings: 1.0.1
-      textlint-rule-date-weekday-mismatch: 1.1.1(supports-color@10.2.2)
-      textlint-rule-diacritics: 2.1.4(textlint@15.8.0(supports-color@10.2.2))
+      textlint-rule-date-weekday-mismatch: 1.1.1(supports-color@9.4.0)
+      textlint-rule-diacritics: 2.1.4(textlint@15.8.0(supports-color@9.4.0))
       textlint-rule-en-capitalization: 2.0.3
       textlint-rule-footnote-order: 1.0.3
       textlint-rule-helper: 2.5.0
-      textlint-rule-no-dead-link: 6.2.3(textlint@15.8.0(supports-color@10.2.2))
+      textlint-rule-no-dead-link: 6.2.3(textlint@15.8.0(supports-color@9.4.0))
       textlint-rule-no-empty-section: 1.1.0
       textlint-rule-no-todo: 2.0.1
       textlint-rule-terminology: 5.2.16
@@ -6319,94 +6307,90 @@ snapshots:
 
   '@sec-ant/readable-stream@0.4.1': {}
 
-  '@secretlint/config-creator@13.0.7':
+  '@secretlint/config-creator@14.1.0(supports-color@9.4.0)':
     dependencies:
-      '@secretlint/types': 13.0.7
-
-  '@secretlint/config-loader@13.0.7(supports-color@10.2.2)':
-    dependencies:
-      '@secretlint/profiler': 13.0.7
-      '@secretlint/resolver': 13.0.7
-      '@secretlint/types': 13.0.7
-      ajv: 8.20.0
-      debug: 4.4.3(supports-color@10.2.2)
-      rc-config-loader: 4.1.4(supports-color@10.2.2)
+      '@secretlint/core': 14.1.0(supports-color@9.4.0)
+      '@secretlint/types': 14.1.0
     transitivePeerDependencies:
       - supports-color
 
-  '@secretlint/core@13.0.7(supports-color@10.2.2)':
+  '@secretlint/config-loader@14.1.0(supports-color@9.4.0)':
     dependencies:
-      '@secretlint/profiler': 13.0.7
-      '@secretlint/types': 13.0.7
-      debug: 4.4.3(supports-color@10.2.2)
+      '@secretlint/core': 14.1.0(supports-color@9.4.0)
+      '@secretlint/profiler': 14.1.0
+      '@secretlint/resolver': 14.1.0
+      '@secretlint/types': 14.1.0
+      debug: 4.4.3(supports-color@9.4.0)
+      rc-config-loader: 4.2.0(supports-color@9.4.0)
+    transitivePeerDependencies:
+      - supports-color
+
+  '@secretlint/core@14.1.0(supports-color@9.4.0)':
+    dependencies:
+      '@secretlint/profiler': 14.1.0
+      '@secretlint/types': 14.1.0
+      '@textlint/regexp-string-matcher': 2.0.4
+      debug: 4.4.3(supports-color@9.4.0)
+      picomatch: 4.0.7
       structured-source: 4.0.0
     transitivePeerDependencies:
       - supports-color
 
-  '@secretlint/formatter@13.0.7(supports-color@10.2.2)':
+  '@secretlint/formatter@14.1.0(supports-color@9.4.0)':
     dependencies:
-      '@secretlint/resolver': 13.0.7
-      '@secretlint/types': 13.0.7
-      '@textlint/linter-formatter': 15.8.0(supports-color@10.2.2)
-      '@textlint/module-interop': 15.8.0
-      '@textlint/types': 15.8.0
-      chalk: 5.6.2
-      debug: 4.4.3(supports-color@10.2.2)
-      pluralize: 8.0.0
-      strip-ansi: 7.2.0
-      table: 6.9.0
-      terminal-link: 5.0.0
+      '@secretlint/resolver': 14.1.0
+      '@secretlint/types': 14.1.0
+      debug: 4.4.3(supports-color@9.4.0)
+      js-yaml: 5.5.0
     transitivePeerDependencies:
       - supports-color
 
-  '@secretlint/node@13.0.7(supports-color@10.2.2)':
+  '@secretlint/node@14.1.0(supports-color@9.4.0)':
     dependencies:
-      '@secretlint/config-loader': 13.0.7(supports-color@10.2.2)
-      '@secretlint/core': 13.0.7(supports-color@10.2.2)
-      '@secretlint/formatter': 13.0.7(supports-color@10.2.2)
-      '@secretlint/profiler': 13.0.7
-      '@secretlint/source-creator': 13.0.7
-      '@secretlint/types': 13.0.7
-      debug: 4.4.3(supports-color@10.2.2)
-      p-map: 7.1.1
+      '@secretlint/config-loader': 14.1.0(supports-color@9.4.0)
+      '@secretlint/core': 14.1.0(supports-color@9.4.0)
+      '@secretlint/formatter': 14.1.0(supports-color@9.4.0)
+      '@secretlint/profiler': 14.1.0
+      '@secretlint/source-creator': 14.1.0
+      '@secretlint/types': 14.1.0
+      debug: 4.4.3(supports-color@9.4.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@secretlint/profiler@13.0.7': {}
+  '@secretlint/profiler@14.1.0': {}
 
-  '@secretlint/resolver@13.0.7': {}
+  '@secretlint/resolver@14.1.0': {}
 
   '@secretlint/secretlint-rule-preset-recommend@13.0.7': {}
 
-  '@secretlint/source-creator@13.0.7':
+  '@secretlint/source-creator@14.1.0':
     dependencies:
-      '@secretlint/types': 13.0.7
+      '@secretlint/types': 14.1.0
       istextorbinary: 9.5.0
 
-  '@secretlint/types@13.0.7': {}
+  '@secretlint/types@14.1.0': {}
 
-  '@secretlint/walker@13.0.7':
+  '@secretlint/walker@14.1.0':
     dependencies:
-      ignore: 7.0.12
       picomatch: 4.0.7
 
-  '@semantic-release/commit-analyzer@13.0.1(semantic-release@25.0.9(supports-color@10.2.2)(typescript@7.0.2))(supports-color@10.2.2)':
+  '@semantic-release/commit-analyzer@13.0.1(semantic-release@25.0.9(supports-color@9.4.0)(typescript@7.0.2))(supports-color@9.4.0)':
     dependencies:
       conventional-changelog-angular: 8.3.1
       conventional-changelog-writer: 8.4.0
       conventional-commits-filter: 5.0.0
       conventional-commits-parser: 6.4.0
-      debug: 4.4.3(supports-color@10.2.2)
-      import-from-esm: 2.0.0(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
+      import-from-esm: 2.0.0(supports-color@9.4.0)
       lodash-es: 4.18.1
       micromatch: 4.0.8
-      semantic-release: 25.0.9(supports-color@10.2.2)(typescript@7.0.2)
+      semantic-release: 25.0.9(supports-color@9.4.0)(typescript@7.0.2)
     transitivePeerDependencies:
       - supports-color
 
   '@semantic-release/error@4.0.0': {}
 
-  '@semantic-release/github@12.0.10(semantic-release@25.0.9(supports-color@10.2.2)(typescript@7.0.2))(supports-color@10.2.2)':
+  '@semantic-release/github@12.0.10(semantic-release@25.0.9(supports-color@9.4.0)(typescript@7.0.2))(supports-color@9.4.0)':
     dependencies:
       '@octokit/core': 7.0.8
       '@octokit/plugin-paginate-rest': 15.0.0(@octokit/core@7.0.8)
@@ -6414,15 +6398,15 @@ snapshots:
       '@octokit/plugin-throttling': 11.0.5(@octokit/core@7.0.8)
       '@semantic-release/error': 4.0.0
       aggregate-error: 5.0.0
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
       dir-glob: 3.0.1
-      http-proxy-agent: 9.1.0(supports-color@10.2.2)
-      https-proxy-agent: 9.1.0(supports-color@10.2.2)
+      http-proxy-agent: 9.1.0(supports-color@9.4.0)
+      https-proxy-agent: 9.1.0(supports-color@9.4.0)
       issue-parser: 7.0.2
       lodash-es: 4.18.1
       mime: 4.1.1
       p-filter: 4.1.0
-      semantic-release: 25.0.9(supports-color@10.2.2)(typescript@7.0.2)
+      semantic-release: 25.0.9(supports-color@9.4.0)(typescript@7.0.2)
       tinyglobby: 0.2.17
       undici: 8.12.3
       url-join: 5.0.0
@@ -6430,7 +6414,7 @@ snapshots:
       - kerberos
       - supports-color
 
-  '@semantic-release/npm@13.2.0(semantic-release@25.0.9(supports-color@10.2.2)(typescript@7.0.2))':
+  '@semantic-release/npm@13.2.0(semantic-release@25.0.9(supports-color@9.4.0)(typescript@7.0.2))':
     dependencies:
       '@actions/core': 3.0.1
       '@semantic-release/error': 4.0.0
@@ -6445,21 +6429,21 @@ snapshots:
       rc: 1.2.8
       read-pkg: 10.1.0
       registry-auth-token: 5.1.1
-      semantic-release: 25.0.9(supports-color@10.2.2)(typescript@7.0.2)
+      semantic-release: 25.0.9(supports-color@9.4.0)(typescript@7.0.2)
       semver: 7.8.5
       tempy: 3.2.0
 
-  '@semantic-release/release-notes-generator@14.1.1(semantic-release@25.0.9(supports-color@10.2.2)(typescript@7.0.2))(supports-color@10.2.2)':
+  '@semantic-release/release-notes-generator@14.1.1(semantic-release@25.0.9(supports-color@9.4.0)(typescript@7.0.2))(supports-color@9.4.0)':
     dependencies:
       conventional-changelog-angular: 8.3.1
       conventional-changelog-writer: 8.4.0
       conventional-commits-filter: 5.0.0
       conventional-commits-parser: 6.4.0
-      debug: 4.4.3(supports-color@10.2.2)
-      import-from-esm: 2.0.0(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
+      import-from-esm: 2.0.0(supports-color@9.4.0)
       lodash-es: 4.18.1
       read-package-up: 11.0.0
-      semantic-release: 25.0.9(supports-color@10.2.2)(typescript@7.0.2)
+      semantic-release: 25.0.9(supports-color@9.4.0)(typescript@7.0.2)
     transitivePeerDependencies:
       - supports-color
 
@@ -6612,17 +6596,17 @@ snapshots:
 
   '@textlint/ast-node-types@4.4.3': {}
 
-  '@textlint/ast-tester@12.6.1(supports-color@10.2.2)':
+  '@textlint/ast-tester@12.6.1(supports-color@9.4.0)':
     dependencies:
       '@textlint/ast-node-types': 12.6.1
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@textlint/ast-tester@15.8.0(supports-color@10.2.2)':
+  '@textlint/ast-tester@15.8.0(supports-color@9.4.0)':
     dependencies:
       '@textlint/ast-node-types': 15.8.0
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -6634,15 +6618,15 @@ snapshots:
     dependencies:
       '@textlint/ast-node-types': 15.8.0
 
-  '@textlint/config-loader@15.8.0(supports-color@10.2.2)':
+  '@textlint/config-loader@15.8.0(supports-color@9.4.0)':
     dependencies:
-      '@textlint/kernel': 15.8.0(supports-color@10.2.2)
+      '@textlint/kernel': 15.8.0(supports-color@9.4.0)
       '@textlint/module-interop': 15.8.0
       '@textlint/resolver': 15.8.0
       '@textlint/types': 15.8.0
       '@textlint/utils': 15.8.0
-      debug: 4.4.3(supports-color@10.2.2)
-      rc-config-loader: 4.1.4(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
+      rc-config-loader: 4.1.4(supports-color@9.4.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -6650,12 +6634,12 @@ snapshots:
 
   '@textlint/feature-flag@15.8.0': {}
 
-  '@textlint/fixer-formatter@15.8.0(supports-color@10.2.2)':
+  '@textlint/fixer-formatter@15.8.0(supports-color@9.4.0)':
     dependencies:
       '@textlint/module-interop': 15.8.0
       '@textlint/resolver': 15.8.0
       '@textlint/types': 15.8.0
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
       diff: 8.0.4
       string-width: 4.2.3
       strip-ansi: 6.0.1
@@ -6663,44 +6647,44 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@textlint/kernel@12.6.1(supports-color@10.2.2)':
+  '@textlint/kernel@12.6.1(supports-color@9.4.0)':
     dependencies:
       '@textlint/ast-node-types': 12.6.1
-      '@textlint/ast-tester': 12.6.1(supports-color@10.2.2)
+      '@textlint/ast-tester': 12.6.1(supports-color@9.4.0)
       '@textlint/ast-traverse': 12.6.1
       '@textlint/feature-flag': 12.6.1
-      '@textlint/source-code-fixer': 12.6.1(supports-color@10.2.2)
+      '@textlint/source-code-fixer': 12.6.1(supports-color@9.4.0)
       '@textlint/types': 12.6.1
       '@textlint/utils': 12.6.1
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
       deep-equal: 1.1.2
       structured-source: 4.0.0
     transitivePeerDependencies:
       - supports-color
 
-  '@textlint/kernel@15.8.0(supports-color@10.2.2)':
+  '@textlint/kernel@15.8.0(supports-color@9.4.0)':
     dependencies:
       '@textlint/ast-node-types': 15.8.0
-      '@textlint/ast-tester': 15.8.0(supports-color@10.2.2)
+      '@textlint/ast-tester': 15.8.0(supports-color@9.4.0)
       '@textlint/ast-traverse': 15.8.0
       '@textlint/feature-flag': 15.8.0
-      '@textlint/source-code-fixer': 15.8.0(supports-color@10.2.2)
+      '@textlint/source-code-fixer': 15.8.0(supports-color@9.4.0)
       '@textlint/types': 15.8.0
       '@textlint/utils': 15.8.0
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
       fast-equals: 4.0.3
       structured-source: 4.0.0
     transitivePeerDependencies:
       - supports-color
 
-  '@textlint/linter-formatter@15.8.0(supports-color@10.2.2)':
+  '@textlint/linter-formatter@15.8.0(supports-color@9.4.0)':
     dependencies:
       '@azu/format-text': 1.0.2
       '@azu/style-format': 1.0.1
       '@textlint/module-interop': 15.8.0
       '@textlint/resolver': 15.8.0
       '@textlint/types': 15.8.0
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
       js-yaml: 5.5.0
       lodash: 4.18.1
       pluralize: 2.0.0
@@ -6711,30 +6695,30 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@textlint/markdown-to-ast@12.6.1(supports-color@10.2.2)':
+  '@textlint/markdown-to-ast@12.6.1(supports-color@9.4.0)':
     dependencies:
       '@textlint/ast-node-types': 12.6.1
-      debug: 4.4.3(supports-color@10.2.2)
-      mdast-util-gfm-autolink-literal: 0.1.3(supports-color@10.2.2)
-      remark-footnotes: 3.0.0(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
+      mdast-util-gfm-autolink-literal: 0.1.3(supports-color@9.4.0)
+      remark-footnotes: 3.0.0(supports-color@9.4.0)
       remark-frontmatter: 3.0.0
-      remark-gfm: 1.0.0(supports-color@10.2.2)
-      remark-parse: 9.0.0(supports-color@10.2.2)
+      remark-gfm: 1.0.0(supports-color@9.4.0)
+      remark-parse: 9.0.0(supports-color@9.4.0)
       traverse: 0.6.14
       unified: 9.2.2
     transitivePeerDependencies:
       - supports-color
 
-  '@textlint/markdown-to-ast@15.8.0(supports-color@10.2.2)':
+  '@textlint/markdown-to-ast@15.8.0(supports-color@9.4.0)':
     dependencies:
       '@textlint/ast-node-types': 15.8.0
-      debug: 4.4.3(supports-color@10.2.2)
-      mdast-util-gfm-autolink-literal: 0.1.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
+      mdast-util-gfm-autolink-literal: 0.1.3(supports-color@9.4.0)
       neotraverse: 0.6.18
-      remark-footnotes: 3.0.0(supports-color@10.2.2)
+      remark-footnotes: 3.0.0(supports-color@9.4.0)
       remark-frontmatter: 3.0.0
-      remark-gfm: 1.0.0(supports-color@10.2.2)
-      remark-parse: 9.0.0(supports-color@10.2.2)
+      remark-gfm: 1.0.0(supports-color@9.4.0)
+      remark-parse: 9.0.0(supports-color@9.4.0)
       structured-source: 4.0.0
       unified: 9.2.2
     transitivePeerDependencies:
@@ -6751,19 +6735,21 @@ snapshots:
       lodash.uniqwith: 4.5.0
       to-regex: 3.0.2
 
+  '@textlint/regexp-string-matcher@2.0.4': {}
+
   '@textlint/resolver@15.8.0': {}
 
-  '@textlint/source-code-fixer@12.6.1(supports-color@10.2.2)':
+  '@textlint/source-code-fixer@12.6.1(supports-color@9.4.0)':
     dependencies:
       '@textlint/types': 12.6.1
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@textlint/source-code-fixer@15.8.0(supports-color@10.2.2)':
+  '@textlint/source-code-fixer@15.8.0(supports-color@9.4.0)':
     dependencies:
       '@textlint/types': 15.8.0
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -6775,15 +6761,15 @@ snapshots:
     dependencies:
       '@textlint/ast-node-types': 15.8.0
 
-  '@textlint/textlint-plugin-markdown@12.6.1(supports-color@10.2.2)':
+  '@textlint/textlint-plugin-markdown@12.6.1(supports-color@9.4.0)':
     dependencies:
-      '@textlint/markdown-to-ast': 12.6.1(supports-color@10.2.2)
+      '@textlint/markdown-to-ast': 12.6.1(supports-color@9.4.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@textlint/textlint-plugin-markdown@15.8.0(supports-color@10.2.2)':
+  '@textlint/textlint-plugin-markdown@15.8.0(supports-color@9.4.0)':
     dependencies:
-      '@textlint/markdown-to-ast': 15.8.0(supports-color@10.2.2)
+      '@textlint/markdown-to-ast': 15.8.0(supports-color@9.4.0)
       '@textlint/types': 15.8.0
     transitivePeerDependencies:
       - supports-color
@@ -7040,7 +7026,7 @@ snapshots:
       json-schema-traverse: 1.0.0
       require-from-string: 2.0.2
 
-  alex@11.0.1(supports-color@10.2.2):
+  alex@11.0.1(supports-color@9.4.0):
     dependencies:
       '@types/mdast': 3.0.15
       '@types/nlcst': 1.0.4
@@ -7048,17 +7034,17 @@ snapshots:
       rehype-parse: 8.0.5
       rehype-retext: 3.0.2
       remark-frontmatter: 4.0.1
-      remark-gfm: 3.0.1(supports-color@10.2.2)
-      remark-mdx: 2.0.0(supports-color@10.2.2)
-      remark-message-control: 7.1.1(supports-color@10.2.2)
-      remark-parse: 10.0.2(supports-color@10.2.2)
+      remark-gfm: 3.0.1(supports-color@9.4.0)
+      remark-mdx: 2.0.0(supports-color@9.4.0)
+      remark-message-control: 7.1.1(supports-color@9.4.0)
+      remark-parse: 10.0.2(supports-color@9.4.0)
       remark-retext: 5.0.1
       retext-english: 4.1.0
       retext-equality: 6.6.0
       retext-profanities: 7.2.2
       unified: 10.1.2
-      unified-diff: 4.0.1(supports-color@10.2.2)
-      unified-engine: 10.1.0(supports-color@10.2.2)
+      unified-diff: 4.0.1(supports-color@9.4.0)
+      unified-engine: 10.1.0(supports-color@9.4.0)
       update-notifier: 6.0.2
       vfile: 5.3.7
       vfile-reporter: 7.0.5
@@ -7574,11 +7560,11 @@ snapshots:
       es-errors: 1.3.0
       is-data-view: 1.0.2
 
-  debug@4.4.3(supports-color@10.2.2):
+  debug@4.4.3(supports-color@9.4.0):
     dependencies:
       ms: 2.1.3
     optionalDependencies:
-      supports-color: 10.2.2
+      supports-color: 9.4.0
 
   decamelize-keys@1.1.1:
     dependencies:
@@ -8171,9 +8157,9 @@ snapshots:
       es-errors: 1.3.0
       get-intrinsic: 1.3.0
 
-  git-diff-tree@1.1.0(supports-color@10.2.2):
+  git-diff-tree@1.1.0(supports-color@9.4.0):
     dependencies:
-      git-spawned-stream: 1.0.1(supports-color@10.2.2)
+      git-spawned-stream: 1.0.1(supports-color@9.4.0)
       pump-chain: 1.0.0
       split-transform-stream: 0.1.1
       through2: 2.0.0
@@ -8191,9 +8177,9 @@ snapshots:
       through2: 2.0.5
       traverse: 0.6.8
 
-  git-spawned-stream@1.0.1(supports-color@10.2.2):
+  git-spawned-stream@1.0.1(supports-color@9.4.0):
     dependencies:
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
       spawn-to-readstream: 0.1.3
     transitivePeerDependencies:
       - supports-color
@@ -8297,8 +8283,6 @@ snapshots:
   has-flag@3.0.0: {}
 
   has-flag@4.0.0: {}
-
-  has-flag@5.0.1: {}
 
   has-property-descriptors@1.0.2:
     dependencies:
@@ -8426,10 +8410,10 @@ snapshots:
 
   http-cache-semantics@4.3.0: {}
 
-  http-proxy-agent@9.1.0(supports-color@10.2.2):
+  http-proxy-agent@9.1.0(supports-color@9.4.0):
     dependencies:
       agent-base: 9.0.0
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
       proxy-agent-negotiate: 1.1.0
     transitivePeerDependencies:
       - kerberos
@@ -8440,10 +8424,10 @@ snapshots:
       quick-lru: 5.1.1
       resolve-alpn: 1.2.1
 
-  https-proxy-agent@9.1.0(supports-color@10.2.2):
+  https-proxy-agent@9.1.0(supports-color@9.4.0):
     dependencies:
       agent-base: 9.0.0
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
       proxy-agent-negotiate: 1.1.0
     transitivePeerDependencies:
       - kerberos
@@ -8465,8 +8449,6 @@ snapshots:
 
   ignore@5.3.2: {}
 
-  ignore@7.0.12: {}
-
   ignore@7.0.6: {}
 
   import-fresh@3.3.1:
@@ -8474,9 +8456,9 @@ snapshots:
       parent-module: 1.0.1
       resolve-from: 4.0.0
 
-  import-from-esm@2.0.0(supports-color@10.2.2):
+  import-from-esm@2.0.0(supports-color@9.4.0):
     dependencies:
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
       import-meta-resolve: 4.2.0
     transitivePeerDependencies:
       - supports-color
@@ -9099,10 +9081,10 @@ snapshots:
       crypt: 0.0.2
       is-buffer: 1.1.6
 
-  mdast-comment-marker@2.1.2(supports-color@10.2.2):
+  mdast-comment-marker@2.1.2(supports-color@9.4.0):
     dependencies:
       '@types/mdast': 3.0.15
-      mdast-util-mdx-expression: 1.3.2(supports-color@10.2.2)
+      mdast-util-mdx-expression: 1.3.2(supports-color@9.4.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -9119,30 +9101,30 @@ snapshots:
       unist-util-is: 5.2.1
       unist-util-visit-parents: 5.1.3
 
-  mdast-util-footnote@0.1.7(supports-color@10.2.2):
+  mdast-util-footnote@0.1.7(supports-color@9.4.0):
     dependencies:
       mdast-util-to-markdown: 0.6.5
-      micromark: 2.11.4(supports-color@10.2.2)
+      micromark: 2.11.4(supports-color@9.4.0)
     transitivePeerDependencies:
       - supports-color
 
-  mdast-util-from-markdown@0.8.5(supports-color@10.2.2):
+  mdast-util-from-markdown@0.8.5(supports-color@9.4.0):
     dependencies:
       '@types/mdast': 3.0.15
       mdast-util-to-string: 2.0.0
-      micromark: 2.11.4(supports-color@10.2.2)
+      micromark: 2.11.4(supports-color@9.4.0)
       parse-entities: 2.0.0
       unist-util-stringify-position: 2.0.3
     transitivePeerDependencies:
       - supports-color
 
-  mdast-util-from-markdown@1.3.1(supports-color@10.2.2):
+  mdast-util-from-markdown@1.3.1(supports-color@9.4.0):
     dependencies:
       '@types/mdast': 3.0.15
       '@types/unist': 2.0.11
       decode-named-character-reference: 1.3.0
       mdast-util-to-string: 3.2.0
-      micromark: 3.2.0(supports-color@10.2.2)
+      micromark: 3.2.0(supports-color@9.4.0)
       micromark-util-decode-numeric-character-reference: 1.1.0
       micromark-util-decode-string: 1.1.0
       micromark-util-normalize-identifier: 1.1.0
@@ -9163,11 +9145,11 @@ snapshots:
       mdast-util-to-markdown: 1.5.0
       micromark-extension-frontmatter: 1.1.1
 
-  mdast-util-gfm-autolink-literal@0.1.3(supports-color@10.2.2):
+  mdast-util-gfm-autolink-literal@0.1.3(supports-color@9.4.0):
     dependencies:
       ccount: 1.1.0
       mdast-util-find-and-replace: 1.1.1
-      micromark: 2.11.4(supports-color@10.2.2)
+      micromark: 2.11.4(supports-color@9.4.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -9198,11 +9180,11 @@ snapshots:
       markdown-table: 2.0.0
       mdast-util-to-markdown: 0.6.5
 
-  mdast-util-gfm-table@1.0.7(supports-color@10.2.2):
+  mdast-util-gfm-table@1.0.7(supports-color@9.4.0):
     dependencies:
       '@types/mdast': 3.0.15
       markdown-table: 3.0.4
-      mdast-util-from-markdown: 1.3.1(supports-color@10.2.2)
+      mdast-util-from-markdown: 1.3.1(supports-color@9.4.0)
       mdast-util-to-markdown: 1.5.0
     transitivePeerDependencies:
       - supports-color
@@ -9216,9 +9198,9 @@ snapshots:
       '@types/mdast': 3.0.15
       mdast-util-to-markdown: 1.5.0
 
-  mdast-util-gfm@0.1.2(supports-color@10.2.2):
+  mdast-util-gfm@0.1.2(supports-color@9.4.0):
     dependencies:
-      mdast-util-gfm-autolink-literal: 0.1.3(supports-color@10.2.2)
+      mdast-util-gfm-autolink-literal: 0.1.3(supports-color@9.4.0)
       mdast-util-gfm-strikethrough: 0.2.3
       mdast-util-gfm-table: 0.1.6
       mdast-util-gfm-task-list-item: 0.1.6
@@ -9226,36 +9208,36 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  mdast-util-gfm@2.0.2(supports-color@10.2.2):
+  mdast-util-gfm@2.0.2(supports-color@9.4.0):
     dependencies:
-      mdast-util-from-markdown: 1.3.1(supports-color@10.2.2)
+      mdast-util-from-markdown: 1.3.1(supports-color@9.4.0)
       mdast-util-gfm-autolink-literal: 1.0.3
       mdast-util-gfm-footnote: 1.0.2
       mdast-util-gfm-strikethrough: 1.0.3
-      mdast-util-gfm-table: 1.0.7(supports-color@10.2.2)
+      mdast-util-gfm-table: 1.0.7(supports-color@9.4.0)
       mdast-util-gfm-task-list-item: 1.0.2
       mdast-util-to-markdown: 1.5.0
     transitivePeerDependencies:
       - supports-color
 
-  mdast-util-mdx-expression@1.3.2(supports-color@10.2.2):
+  mdast-util-mdx-expression@1.3.2(supports-color@9.4.0):
     dependencies:
       '@types/estree-jsx': 1.0.5
       '@types/hast': 2.3.10
       '@types/mdast': 3.0.15
-      mdast-util-from-markdown: 1.3.1(supports-color@10.2.2)
+      mdast-util-from-markdown: 1.3.1(supports-color@9.4.0)
       mdast-util-to-markdown: 1.5.0
     transitivePeerDependencies:
       - supports-color
 
-  mdast-util-mdx-jsx@2.1.4(supports-color@10.2.2):
+  mdast-util-mdx-jsx@2.1.4(supports-color@9.4.0):
     dependencies:
       '@types/estree-jsx': 1.0.5
       '@types/hast': 2.3.10
       '@types/mdast': 3.0.15
       '@types/unist': 2.0.11
       ccount: 2.0.1
-      mdast-util-from-markdown: 1.3.1(supports-color@10.2.2)
+      mdast-util-from-markdown: 1.3.1(supports-color@9.4.0)
       mdast-util-to-markdown: 1.5.0
       parse-entities: 4.0.2
       stringify-entities: 4.0.4
@@ -9265,22 +9247,22 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  mdast-util-mdx@2.0.1(supports-color@10.2.2):
+  mdast-util-mdx@2.0.1(supports-color@9.4.0):
     dependencies:
-      mdast-util-from-markdown: 1.3.1(supports-color@10.2.2)
-      mdast-util-mdx-expression: 1.3.2(supports-color@10.2.2)
-      mdast-util-mdx-jsx: 2.1.4(supports-color@10.2.2)
-      mdast-util-mdxjs-esm: 1.3.1(supports-color@10.2.2)
+      mdast-util-from-markdown: 1.3.1(supports-color@9.4.0)
+      mdast-util-mdx-expression: 1.3.2(supports-color@9.4.0)
+      mdast-util-mdx-jsx: 2.1.4(supports-color@9.4.0)
+      mdast-util-mdxjs-esm: 1.3.1(supports-color@9.4.0)
       mdast-util-to-markdown: 1.5.0
     transitivePeerDependencies:
       - supports-color
 
-  mdast-util-mdxjs-esm@1.3.1(supports-color@10.2.2):
+  mdast-util-mdxjs-esm@1.3.1(supports-color@9.4.0):
     dependencies:
       '@types/estree-jsx': 1.0.5
       '@types/hast': 2.3.10
       '@types/mdast': 3.0.15
-      mdast-util-from-markdown: 1.3.1(supports-color@10.2.2)
+      mdast-util-from-markdown: 1.3.1(supports-color@9.4.0)
       mdast-util-to-markdown: 1.5.0
     transitivePeerDependencies:
       - supports-color
@@ -9368,9 +9350,9 @@ snapshots:
       micromark-util-types: 1.1.0
       uvu: 0.5.6
 
-  micromark-extension-footnote@0.3.2(supports-color@10.2.2):
+  micromark-extension-footnote@0.3.2(supports-color@9.4.0):
     dependencies:
-      micromark: 2.11.4(supports-color@10.2.2)
+      micromark: 2.11.4(supports-color@9.4.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -9385,9 +9367,9 @@ snapshots:
       micromark-util-symbol: 1.1.0
       micromark-util-types: 1.1.0
 
-  micromark-extension-gfm-autolink-literal@0.5.7(supports-color@10.2.2):
+  micromark-extension-gfm-autolink-literal@0.5.7(supports-color@9.4.0):
     dependencies:
-      micromark: 2.11.4(supports-color@10.2.2)
+      micromark: 2.11.4(supports-color@9.4.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -9409,9 +9391,9 @@ snapshots:
       micromark-util-types: 1.1.0
       uvu: 0.5.6
 
-  micromark-extension-gfm-strikethrough@0.6.5(supports-color@10.2.2):
+  micromark-extension-gfm-strikethrough@0.6.5(supports-color@9.4.0):
     dependencies:
-      micromark: 2.11.4(supports-color@10.2.2)
+      micromark: 2.11.4(supports-color@9.4.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -9424,9 +9406,9 @@ snapshots:
       micromark-util-types: 1.1.0
       uvu: 0.5.6
 
-  micromark-extension-gfm-table@0.4.3(supports-color@10.2.2):
+  micromark-extension-gfm-table@0.4.3(supports-color@9.4.0):
     dependencies:
-      micromark: 2.11.4(supports-color@10.2.2)
+      micromark: 2.11.4(supports-color@9.4.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -9444,9 +9426,9 @@ snapshots:
     dependencies:
       micromark-util-types: 1.1.0
 
-  micromark-extension-gfm-task-list-item@0.3.3(supports-color@10.2.2):
+  micromark-extension-gfm-task-list-item@0.3.3(supports-color@9.4.0):
     dependencies:
-      micromark: 2.11.4(supports-color@10.2.2)
+      micromark: 2.11.4(supports-color@9.4.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -9458,14 +9440,14 @@ snapshots:
       micromark-util-types: 1.1.0
       uvu: 0.5.6
 
-  micromark-extension-gfm@0.3.3(supports-color@10.2.2):
+  micromark-extension-gfm@0.3.3(supports-color@9.4.0):
     dependencies:
-      micromark: 2.11.4(supports-color@10.2.2)
-      micromark-extension-gfm-autolink-literal: 0.5.7(supports-color@10.2.2)
-      micromark-extension-gfm-strikethrough: 0.6.5(supports-color@10.2.2)
-      micromark-extension-gfm-table: 0.4.3(supports-color@10.2.2)
+      micromark: 2.11.4(supports-color@9.4.0)
+      micromark-extension-gfm-autolink-literal: 0.5.7(supports-color@9.4.0)
+      micromark-extension-gfm-strikethrough: 0.6.5(supports-color@9.4.0)
+      micromark-extension-gfm-table: 0.4.3(supports-color@9.4.0)
       micromark-extension-gfm-tagfilter: 0.3.0
-      micromark-extension-gfm-task-list-item: 0.3.3(supports-color@10.2.2)
+      micromark-extension-gfm-task-list-item: 0.3.3(supports-color@9.4.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -9645,17 +9627,17 @@ snapshots:
 
   micromark-util-types@1.1.0: {}
 
-  micromark@2.11.4(supports-color@10.2.2):
+  micromark@2.11.4(supports-color@9.4.0):
     dependencies:
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
       parse-entities: 2.0.0
     transitivePeerDependencies:
       - supports-color
 
-  micromark@3.2.0(supports-color@10.2.2):
+  micromark@3.2.0(supports-color@9.4.0):
     dependencies:
       '@types/debug': 4.1.13
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
       decode-named-character-reference: 1.3.0
       micromark-core-commonmark: 1.1.0
       micromark-factory-space: 1.1.0
@@ -10365,9 +10347,18 @@ snapshots:
 
   quotation@2.0.3: {}
 
-  rc-config-loader@4.1.4(supports-color@10.2.2):
+  rc-config-loader@4.1.4(supports-color@9.4.0):
     dependencies:
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
+      js-yaml: 5.5.0
+      json5: 2.2.3
+      require-from-string: 2.0.2
+    transitivePeerDependencies:
+      - supports-color
+
+  rc-config-loader@4.2.0(supports-color@9.4.0):
+    dependencies:
+      debug: 4.4.3(supports-color@9.4.0)
       js-yaml: 5.5.0
       json5: 2.2.3
       require-from-string: 2.0.2
@@ -10517,10 +10508,10 @@ snapshots:
       hast-util-to-nlcst: 2.2.0
       unified: 10.1.2
 
-  remark-footnotes@3.0.0(supports-color@10.2.2):
+  remark-footnotes@3.0.0(supports-color@9.4.0):
     dependencies:
-      mdast-util-footnote: 0.1.7(supports-color@10.2.2)
-      micromark-extension-footnote: 0.3.2(supports-color@10.2.2)
+      mdast-util-footnote: 0.1.7(supports-color@9.4.0)
+      micromark-extension-footnote: 0.3.2(supports-color@9.4.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -10536,50 +10527,50 @@ snapshots:
       micromark-extension-frontmatter: 1.1.1
       unified: 10.1.2
 
-  remark-gfm@1.0.0(supports-color@10.2.2):
+  remark-gfm@1.0.0(supports-color@9.4.0):
     dependencies:
-      mdast-util-gfm: 0.1.2(supports-color@10.2.2)
-      micromark-extension-gfm: 0.3.3(supports-color@10.2.2)
+      mdast-util-gfm: 0.1.2(supports-color@9.4.0)
+      micromark-extension-gfm: 0.3.3(supports-color@9.4.0)
     transitivePeerDependencies:
       - supports-color
 
-  remark-gfm@3.0.1(supports-color@10.2.2):
+  remark-gfm@3.0.1(supports-color@9.4.0):
     dependencies:
       '@types/mdast': 3.0.15
-      mdast-util-gfm: 2.0.2(supports-color@10.2.2)
+      mdast-util-gfm: 2.0.2(supports-color@9.4.0)
       micromark-extension-gfm: 2.0.3
       unified: 10.1.2
     transitivePeerDependencies:
       - supports-color
 
-  remark-mdx@2.0.0(supports-color@10.2.2):
+  remark-mdx@2.0.0(supports-color@9.4.0):
     dependencies:
-      mdast-util-mdx: 2.0.1(supports-color@10.2.2)
+      mdast-util-mdx: 2.0.1(supports-color@9.4.0)
       micromark-extension-mdxjs: 1.0.1
     transitivePeerDependencies:
       - supports-color
 
-  remark-message-control@7.1.1(supports-color@10.2.2):
+  remark-message-control@7.1.1(supports-color@9.4.0):
     dependencies:
       '@types/mdast': 3.0.15
-      mdast-comment-marker: 2.1.2(supports-color@10.2.2)
+      mdast-comment-marker: 2.1.2(supports-color@9.4.0)
       unified: 10.1.2
       unified-message-control: 4.0.0
       vfile: 5.3.7
     transitivePeerDependencies:
       - supports-color
 
-  remark-parse@10.0.2(supports-color@10.2.2):
+  remark-parse@10.0.2(supports-color@9.4.0):
     dependencies:
       '@types/mdast': 3.0.15
-      mdast-util-from-markdown: 1.3.1(supports-color@10.2.2)
+      mdast-util-from-markdown: 1.3.1(supports-color@9.4.0)
       unified: 10.1.2
     transitivePeerDependencies:
       - supports-color
 
-  remark-parse@9.0.0(supports-color@10.2.2):
+  remark-parse@9.0.0(supports-color@9.4.0):
     dependencies:
-      mdast-util-from-markdown: 0.8.5(supports-color@10.2.2)
+      mdast-util-from-markdown: 0.8.5(supports-color@9.4.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -10738,16 +10729,15 @@ snapshots:
 
   safer-buffer@2.1.2: {}
 
-  secretlint@13.0.7(supports-color@10.2.2):
+  secretlint@14.1.0(supports-color@9.4.0):
     dependencies:
-      '@secretlint/config-creator': 13.0.7
-      '@secretlint/formatter': 13.0.7(supports-color@10.2.2)
-      '@secretlint/node': 13.0.7(supports-color@10.2.2)
-      '@secretlint/profiler': 13.0.7
-      '@secretlint/resolver': 13.0.7
-      '@secretlint/walker': 13.0.7
-      debug: 4.4.3(supports-color@10.2.2)
-      read-pkg: 10.1.0
+      '@secretlint/config-creator': 14.1.0(supports-color@9.4.0)
+      '@secretlint/formatter': 14.1.0(supports-color@9.4.0)
+      '@secretlint/node': 14.1.0(supports-color@9.4.0)
+      '@secretlint/profiler': 14.1.0
+      '@secretlint/resolver': 14.1.0
+      '@secretlint/walker': 14.1.0
+      debug: 4.4.3(supports-color@9.4.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -10756,16 +10746,16 @@ snapshots:
       map-like: 1.1.3
       txt-ast-traverse: 1.2.1
 
-  semantic-release@25.0.9(supports-color@10.2.2)(typescript@7.0.2):
+  semantic-release@25.0.9(supports-color@9.4.0)(typescript@7.0.2):
     dependencies:
-      '@semantic-release/commit-analyzer': 13.0.1(semantic-release@25.0.9(supports-color@10.2.2)(typescript@7.0.2))(supports-color@10.2.2)
+      '@semantic-release/commit-analyzer': 13.0.1(semantic-release@25.0.9(supports-color@9.4.0)(typescript@7.0.2))(supports-color@9.4.0)
       '@semantic-release/error': 4.0.0
-      '@semantic-release/github': 12.0.10(semantic-release@25.0.9(supports-color@10.2.2)(typescript@7.0.2))(supports-color@10.2.2)
-      '@semantic-release/npm': 13.2.0(semantic-release@25.0.9(supports-color@10.2.2)(typescript@7.0.2))
-      '@semantic-release/release-notes-generator': 14.1.1(semantic-release@25.0.9(supports-color@10.2.2)(typescript@7.0.2))(supports-color@10.2.2)
+      '@semantic-release/github': 12.0.10(semantic-release@25.0.9(supports-color@9.4.0)(typescript@7.0.2))(supports-color@9.4.0)
+      '@semantic-release/npm': 13.2.0(semantic-release@25.0.9(supports-color@9.4.0)(typescript@7.0.2))
+      '@semantic-release/release-notes-generator': 14.1.1(semantic-release@25.0.9(supports-color@9.4.0)(typescript@7.0.2))(supports-color@9.4.0)
       aggregate-error: 5.0.0
       cosmiconfig: 9.0.2(typescript@7.0.2)
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
       env-ci: 11.2.0
       execa: 9.6.1
       figures: 6.1.0
@@ -10774,7 +10764,7 @@ snapshots:
       git-log-parser: 1.2.1
       hook-std: 4.0.0
       hosted-git-info: 9.0.3
-      import-from-esm: 2.0.0(supports-color@10.2.2)
+      import-from-esm: 2.0.0(supports-color@9.4.0)
       lodash-es: 4.18.1
       marked: 15.0.12
       marked-terminal: 7.3.0(marked@15.0.12)
@@ -11082,8 +11072,6 @@ snapshots:
       make-asynchronous: 1.1.0
       time-span: 5.1.0
 
-  supports-color@10.2.2: {}
-
   supports-color@5.5.0:
     dependencies:
       has-flag: 3.0.0
@@ -11098,11 +11086,6 @@ snapshots:
     dependencies:
       has-flag: 4.0.0
       supports-color: 7.2.0
-
-  supports-hyperlinks@4.6.0:
-    dependencies:
-      has-flag: 5.0.1
-      supports-color: 10.2.2
 
   supports-preserve-symlinks-flag@1.0.0: {}
 
@@ -11150,11 +11133,6 @@ snapshots:
       type-fest: 2.19.0
       unique-string: 3.0.0
 
-  terminal-link@5.0.0:
-    dependencies:
-      ansi-escapes: 7.3.0
-      supports-hyperlinks: 4.6.0
-
   text-table@0.2.0: {}
 
   textextensions@6.11.0:
@@ -11167,9 +11145,9 @@ snapshots:
     dependencies:
       match-index: 1.0.3
 
-  textlint-rule-alex@5.0.0(supports-color@10.2.2):
+  textlint-rule-alex@5.0.0(supports-color@9.4.0):
     dependencies:
-      alex: 11.0.1(supports-color@10.2.2)
+      alex: 11.0.1(supports-color@9.4.0)
       textlint-rule-helper: 2.5.0
     transitivePeerDependencies:
       - supports-color
@@ -11181,19 +11159,19 @@ snapshots:
       misspellings: 1.1.0
       textlint-rule-helper: 1.2.0
 
-  textlint-rule-date-weekday-mismatch@1.1.1(supports-color@10.2.2):
+  textlint-rule-date-weekday-mismatch@1.1.1(supports-color@9.4.0):
     dependencies:
       chrono-node: 2.10.3
       moment: 2.31.0
-      textlint-tester: 12.6.1(supports-color@10.2.2)
+      textlint-tester: 12.6.1(supports-color@9.4.0)
     transitivePeerDependencies:
       - supports-color
 
-  textlint-rule-diacritics@2.1.4(textlint@15.8.0(supports-color@10.2.2)):
+  textlint-rule-diacritics@2.1.4(textlint@15.8.0(supports-color@9.4.0)):
     dependencies:
       match-casing: 2.0.1
       strip-json-comments: 5.0.3
-      textlint: 15.8.0(supports-color@10.2.2)
+      textlint: 15.8.0(supports-color@9.4.0)
 
   textlint-rule-en-capitalization@2.0.3:
     dependencies:
@@ -11213,14 +11191,14 @@ snapshots:
       structured-source: 4.0.0
       unist-util-visit: 2.0.3
 
-  textlint-rule-no-dead-link@6.2.3(textlint@15.8.0(supports-color@10.2.2)):
+  textlint-rule-no-dead-link@6.2.3(textlint@15.8.0(supports-color@9.4.0)):
     dependencies:
       minimatch: 10.2.6
       p-memoize: 8.0.0
       p-queue: 8.1.1
       textlint-rule-helper: 2.5.0
     optionalDependencies:
-      textlint: 15.8.0(supports-color@10.2.2)
+      textlint: 15.8.0(supports-color@9.4.0)
 
   textlint-rule-no-empty-section@1.1.0:
     dependencies:
@@ -11246,11 +11224,11 @@ snapshots:
       textlint-rule-helper: 2.5.0
       write-good: 1.0.8
 
-  textlint-tester@12.6.1(supports-color@10.2.2):
+  textlint-tester@12.6.1(supports-color@9.4.0):
     dependencies:
       '@textlint/feature-flag': 12.6.1
-      '@textlint/kernel': 12.6.1(supports-color@10.2.2)
-      '@textlint/textlint-plugin-markdown': 12.6.1(supports-color@10.2.2)
+      '@textlint/kernel': 12.6.1(supports-color@9.4.0)
+      '@textlint/textlint-plugin-markdown': 12.6.1(supports-color@9.4.0)
       '@textlint/textlint-plugin-text': 12.6.1
     transitivePeerDependencies:
       - supports-color
@@ -11260,29 +11238,29 @@ snapshots:
       object-assign: 4.1.1
       structured-source: 3.0.2
 
-  textlint@15.8.0(supports-color@10.2.2):
+  textlint@15.8.0(supports-color@9.4.0):
     dependencies:
       '@modelcontextprotocol/server': 2.3.1
       '@textlint/ast-node-types': 15.8.0
       '@textlint/ast-traverse': 15.8.0
-      '@textlint/config-loader': 15.8.0(supports-color@10.2.2)
+      '@textlint/config-loader': 15.8.0(supports-color@9.4.0)
       '@textlint/feature-flag': 15.8.0
-      '@textlint/fixer-formatter': 15.8.0(supports-color@10.2.2)
-      '@textlint/kernel': 15.8.0(supports-color@10.2.2)
-      '@textlint/linter-formatter': 15.8.0(supports-color@10.2.2)
+      '@textlint/fixer-formatter': 15.8.0(supports-color@9.4.0)
+      '@textlint/kernel': 15.8.0(supports-color@9.4.0)
+      '@textlint/linter-formatter': 15.8.0(supports-color@9.4.0)
       '@textlint/module-interop': 15.8.0
       '@textlint/resolver': 15.8.0
-      '@textlint/textlint-plugin-markdown': 15.8.0(supports-color@10.2.2)
+      '@textlint/textlint-plugin-markdown': 15.8.0(supports-color@9.4.0)
       '@textlint/textlint-plugin-text': 15.8.0
       '@textlint/types': 15.8.0
       '@textlint/utils': 15.8.0
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
       file-entry-cache: 10.1.4
       glob: 13.0.6
       md5: 2.3.0
       optionator: 0.9.4
       path-to-glob-pattern: 2.0.1
-      rc-config-loader: 4.1.4(supports-color@10.2.2)
+      rc-config-loader: 4.1.4(supports-color@9.4.0)
       read-package-up: 11.0.0
       structured-source: 4.0.0
       zod: 4.6.7
@@ -11520,14 +11498,14 @@ snapshots:
 
   unicorn-magic@0.4.1: {}
 
-  unified-diff@4.0.1(supports-color@10.2.2):
+  unified-diff@4.0.1(supports-color@9.4.0):
     dependencies:
-      git-diff-tree: 1.1.0(supports-color@10.2.2)
+      git-diff-tree: 1.1.0(supports-color@9.4.0)
       vfile-find-up: 6.1.0
     transitivePeerDependencies:
       - supports-color
 
-  unified-engine@10.1.0(supports-color@10.2.2):
+  unified-engine@10.1.0(supports-color@9.4.0):
     dependencies:
       '@types/concat-stream': 2.0.3
       '@types/debug': 4.1.13
@@ -11535,7 +11513,7 @@ snapshots:
       '@types/node': 18.19.130
       '@types/unist': 2.0.11
       concat-stream: 2.0.0
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@9.4.0)
       fault: 2.0.1
       glob: 8.1.0
       ignore: 5.3.2
