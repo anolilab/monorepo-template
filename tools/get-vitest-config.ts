@@ -1,5 +1,5 @@
 /// <reference types="vitest" />
-import type { UserConfig } from "vitest/config";
+import type { ViteUserConfig as UserConfig } from "vitest/config";
 import { defineConfig, configDefaults, coverageConfigDefaults } from "vitest/config";
 
 // https://vitejs.dev/config/
@@ -20,7 +20,7 @@ export const getVitestConfig = (options: UserConfig = {}) => {
                 exclude: ["__fixtures__/**", "__bench__/**", "scripts/**"],
             },
             environment: "node",
-            reporters: process.env.CI_PREFLIGHT ? ["basic", "github-actions"] : ["basic"],
+            reporters: process.env.CI_PREFLIGHT ? ["default", "github-actions"] : ["default"],
             sequence: {
                 seed: VITEST_SEQUENCE_SEED,
             },

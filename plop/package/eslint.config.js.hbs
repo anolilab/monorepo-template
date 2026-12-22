@@ -1,0 +1,5 @@
+import { createConfig } from "@anolilab/eslint-config";
+
+export default createConfig({
+    ignores: ["dist", "coverage", "__fixtures__", "__docs__", "CHANGELOG.md", ".prettierrc.cjs", ".secretlintrc.cjs", "tsup.config.ts", "vitest.config.ts"],
+});
