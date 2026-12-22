@@ -1,5 +1,5 @@
 // The lowest supported major comes from `engines.node`; `.nvmrc` only names the preferred runtime.
-const requiredMajor = Number(/\d+/.exec(require("./package.json").engines.node)[0]);
+const requiredMajor = Number(/\d+/.exec(require("./package.json").engines.node)?.[0]);
 
 // eslint-disable-next-line dot-notation
 if (process.env["SKIP_CHECK"] !== undefined) {
