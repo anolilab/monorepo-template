@@ -1,12 +1,15 @@
+/** @param {string} str */
 const capitalize = (str) => {
     return str.charAt(0).toUpperCase() + str.slice(1);
 };
 
+/** @param {string} str */
 const camelCase = (str) => {
     return str.replace(/[-_](\w)/g, (_, c) => c.toUpperCase());
 };
 
 // eslint-disable-next-line no-unused-vars,import/no-unused-modules,func-names
+/** @param {import("plop").NodePlopAPI} plop */
 export default function (plop) {
     plop.setHelper("capitalize", (text) => {
         return capitalize(camelCase(text));
@@ -47,6 +50,7 @@ export default function (plop) {
             },
         ],
         actions(answers) {
+            /** @type {import("plop").ActionType[]} */
             const actions = [];
 
             if (!answers) return actions;
