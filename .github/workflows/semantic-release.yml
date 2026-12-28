@@ -59,7 +59,7 @@ jobs:
 
             - name: "Setup resources and environment"
               id: "setup"
-              uses: "anolilab/workflows/step/setup@24c7a0fcf8d2b5c679592b083229f6abf2fda0e0" # v26.1.0
+              uses: "anolilab/workflows/step/setup@253eede9bf0602a89f9ad137fcaacf24c3853419" # v26.1.1
               with:
                   node-version: "26.15.1"
                   enable-corepack: "false"
@@ -76,7 +76,7 @@ jobs:
               run: "if [ -d .nx/cache ]; then tar -cf - .nx/cache | lz4 > /tmp/nx_cache.tar.lz4; else echo 'No nx cache to package.'; fi" # compress nx cache
 
             - name: "Upload code coverage to codecov"
-              uses: "anolilab/workflows/step/codecov@24c7a0fcf8d2b5c679592b083229f6abf2fda0e0" # v26.1.0
+              uses: "anolilab/workflows/step/codecov@253eede9bf0602a89f9ad137fcaacf24c3853419" # v26.1.1
               with:
                   run-lint: "false"
                   codecov-token: "${{ secrets.CODECOV_TOKEN }}"
