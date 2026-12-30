@@ -249,14 +249,14 @@ importers:
         specifier: 24.19.5
         version: 24.19.5
       audit-ci:
-        specifier: ^8.1.0
-        version: 8.1.0
+        specifier: ^8.1.1
+        version: 8.1.1
       browserslist-config-anolilab:
-        specifier: ^10.0.0
-        version: 10.0.0
+        specifier: ^10.0.1
+        version: 10.0.1
       commitizen:
-        specifier: ^6.1.0
-        version: 6.1.0(@types/node@24.19.5)
+        specifier: ^6.1.1
+        version: 6.1.1(@types/node@24.19.5)
       cross-env:
         specifier: ^10.1.0
         version: 10.1.0
@@ -1601,8 +1601,8 @@ packages:
     resolution: {integrity: sha512-+q/t7Ekv1EDY2l6Gda6LLiX14rU9TV20Wa3ofeQmwPFZbOMo9DXrLbOjFaaclkXKWidIaopwAObQDqwWtGUjqg==}
     engines: {node: '>= 4.0.0'}
 
-  audit-ci@8.1.0:
-    resolution: {integrity: sha512-dYXtcFNYpyvUIo4FTH70jGqIiqELS3nVyPnvvC2TryRzNsnR29rdSGqmcPWcU/R4/bE/2Pez56aeNkX92h0ipQ==}
+  audit-ci@8.1.1:
+    resolution: {integrity: sha512-A4c8Q4gkBZ9NdmZgHMhe60vMSNjpcLHOEsM6a6btXsRXcexQGdA3NL/2yR8hR709YXrnieRyn1iKhtnDDYHU0g==}
     engines: {node: '>=22.13.0'}
     hasBin: true
 
@@ -1671,9 +1671,9 @@ packages:
     resolution: {integrity: sha512-yQbXgO/OSZVD2IsiLlro+7Hf6Q18EJrKSEsdoMzKePKXct3gvD8oLcOQdIzGupr5Fj+EDe8gO/lxc1BzfMpxvA==}
     engines: {node: '>=8'}
 
-  browserslist-config-anolilab@10.0.0:
-    resolution: {integrity: sha512-qyl+2ybc4d3ufDrBG990zHntDxqXFcfR/UbS5FhgTN0mgrJMWgzmA9nmfsHZMZYERglZrJDRTv0swAKm5OueRQ==}
-    engines: {node: '>=22.12.0 <=25.*'}
+  browserslist-config-anolilab@10.0.1:
+    resolution: {integrity: sha512-p0IWFLAA/KA0HHF56xRLHl9ovphYRkNhjEf9Ap7ZkGcuIgzcFlB1d9YF9FQalYajGbzafODfFPUELh9wHbOdzA==}
+    engines: {node: '>=22.12.0 <=26.*'}
 
   browserslist@4.30.0:
     resolution: {integrity: sha512-t4ozzUM4hG9tl8A7aKwCVFmXBSbKDkYeduivsnuYQ50ZremInN4uYkxAq4AnwqLxOp03cC4cMf3Dl2VkCxOUEQ==}
@@ -1884,8 +1884,8 @@ packages:
     engines: {node: '>= 18'}
     hasBin: true
 
-  commitizen@6.1.0:
-    resolution: {integrity: sha512-QFw5hoAemzspQ/yI5hu+oSvMaMYU/CcVN2dMMxX/RRPDNJmnSnnsvuzmtHtDP8mLHGQwNoYYrNjGd3fvWor0og==}
+  commitizen@6.1.1:
+    resolution: {integrity: sha512-IbOwsSomNjJ8eD4ZGPvcY3wiHwRCQswkd2pnYWUphDdpiMbMrnDlS8aBb4UV7KhY9+gQsD2bHBEamGTyEFuJCg==}
     engines: {node: ^22.23.5 || ^24.22.3 || >=26.13.1}
     hasBin: true
 
@@ -6977,7 +6977,7 @@ snapshots:
 
   at-least-node@1.0.0: {}
 
-  audit-ci@8.1.0:
+  audit-ci@8.1.1:
     dependencies:
       '@streamparser/json': 0.0.26
       '@types/node': 24.19.5
@@ -7052,7 +7052,7 @@ snapshots:
     dependencies:
       fill-range: 7.1.1
 
-  browserslist-config-anolilab@10.0.0: {}
+  browserslist-config-anolilab@10.0.1: {}
 
   browserslist@4.30.0:
     dependencies:
@@ -7268,7 +7268,7 @@ snapshots:
       - '@types/node'
       - typescript
 
-  commitizen@6.1.0(@types/node@24.19.5):
+  commitizen@6.1.1(@types/node@24.19.5):
     dependencies:
       '@commitizen/config': 1.0.1
       cachedir: 2.4.0
