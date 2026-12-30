@@ -28,7 +28,7 @@ overrides:
   # 4.20.4 supports minimatch 11; older releases import the removed `makeRe`.
   eslint-plugin-import-x@<4.20.4: ">=4.20.4 <5"
   glob@10: ">=14.0.6 <15"
-  glob@13: ">=14.0.6 <15"
+  glob@13: ">=14.0.6 <16"
   minimatch@9: ">=11.0.10 <12"
   minimatch@10: ">=11.0.10 <12"
   minimatch@>=11.0.0 <11.0.10: ">=11.0.10 <12"
