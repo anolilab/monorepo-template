@@ -225,17 +225,17 @@ importers:
         specifier: ^11.0.0
         version: 11.0.0(@commitlint/cli@21.3.0(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.6)(typescript@7.1.2))(@types/node@24.19.5)(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.6)(typescript@7.1.2)
       '@anolilab/lint-staged-config':
-        specifier: ^14.0.0
-        version: 14.0.0(@visulima/yaml@2.0.0)(husky@9.1.7)(json5@2.2.3)(jsonc-parser@3.3.1)(lint-staged@17.7.1)(prettier@3.10.3)(secretlint@15.1.0(supports-color@9.4.0))(smol-toml@1.9.0)(vitest@5.1.2(@opentelemetry/api@1.9.1)(@types/node@24.19.5)(vite@8.4.5(@types/node@24.19.5)(jiti@2.7.0)(yaml@2.9.1)))
+        specifier: ^14.0.1
+        version: 14.0.1(@visulima/yaml@2.0.0)(husky@9.1.7)(json5@2.2.3)(jsonc-parser@3.3.1)(lint-staged@17.7.1)(prettier@3.10.3)(secretlint@15.1.0(supports-color@9.4.0))(smol-toml@1.9.0)(vitest@5.1.2(@opentelemetry/api@1.9.1)(@types/node@24.19.5)(vite@8.4.5(@types/node@24.19.5)(jiti@2.7.0)(yaml@2.9.1)))
       '@anolilab/multi-semantic-release':
-        specifier: ^4.6.7
-        version: 4.6.7(@visulima/yaml@2.0.0)(json5@2.2.3)(jsonc-parser@3.3.1)(semantic-release@26.0.3(supports-color@9.4.0))(smol-toml@1.9.0)(supports-color@9.4.0)
+        specifier: ^4.7.0
+        version: 4.7.0(@visulima/yaml@2.0.0)(json5@2.2.3)(jsonc-parser@3.3.1)(semantic-release@26.0.3(supports-color@9.4.0))(smol-toml@1.9.0)(supports-color@9.4.0)
       '@anolilab/prettier-config':
-        specifier: ^11.0.0
-        version: 11.0.0(prettier@3.10.3)
+        specifier: ^11.0.1
+        version: 11.0.1(prettier@3.10.3)
       '@anolilab/textlint-config':
-        specifier: ^14.0.0
-        version: 14.0.0(supports-color@9.4.0)(textlint@16.1.4(supports-color@9.4.0))
+        specifier: ^14.0.1
+        version: 14.0.1(supports-color@9.4.0)(textlint@16.1.4(supports-color@9.4.0))
       '@babel/core':
         specifier: ^8.1.9
         version: 8.1.9
@@ -327,19 +327,19 @@ packages:
     peerDependencies:
       '@commitlint/cli': ^17.6.5 || ^18.x || ^19.x || ^20.0.0 || ^21.0.0
 
-  '@anolilab/lint-staged-config@14.0.0':
-    resolution: {integrity: sha512-bybu8Whzmi5ap2crjfgVXlMbY0OmGa4CKEAXnPsQl4RfOM7EH3mvDV8eIwCE8HXSkvZkpBLBwOpL4pyiVSZGvQ==}
-    engines: {node: '>=22.12.0 <=25.*'}
+  '@anolilab/lint-staged-config@14.0.1':
+    resolution: {integrity: sha512-zZ8DGumHaB7ZsFe7DilsAykOfloT0Gw5q/bMvDgZLoaSgECcdCM5o2vlI9RpRxnW7JhS0fTjTixcqhXc0jZWsg==}
+    engines: {node: '>=22.12.0 <=26.*'}
     hasBin: true
     peerDependencies:
-      eslint: 10.13.0
+      eslint: 10.17.0
       husky: ^9.1.7
       jest: ^29.7.0 || ^30.0.0
       lint-staged: ^16.x || ^17.x
       nano-staged: 1.0.2
-      prettier: 3.9.10
-      secretlint: ^11.7.1 || ^12.0.0 || ^13.0.0
-      stylelint: ^16.x || ^17.x
+      prettier: 3.10.3
+      secretlint: ^11.7.1 || ^12.0.0 || ^13.0.0 || ^14.0.0 || ^15.0.0
+      stylelint: ^16.x || ^17.x || ^18.x
       vitest: ^3.x || ^4.x || ^5.0.0
     peerDependenciesMeta:
       eslint:
@@ -359,27 +359,27 @@ packages:
       vitest:
         optional: true
 
-  '@anolilab/multi-semantic-release@4.6.7':
-    resolution: {integrity: sha512-XUzIUd0IrHUX8KCIJJXxPMOBrNwTH0LAi890Z4Sy317CailbGOdPUwL+bXZel5ahFGXtR3BrF5+ovsfBoRbKqA==}
+  '@anolilab/multi-semantic-release@4.7.0':
+    resolution: {integrity: sha512-M2J5pX/Bu3yw0jXFWT+wTTn78p34pcTdMeQK1uWpLqgtSMxKgJ9lQjgDOnf/4/+oS1s+Zw7zj3TeTxkht2VfRQ==}
     engines: {node: ^22.14.0 || >=24.10.0}
     os: [darwin, linux, win32]
     hasBin: true
     peerDependencies:
       semantic-release: '>=24.2.9'
 
-  '@anolilab/prettier-config@11.0.0':
-    resolution: {integrity: sha512-Wb116DSuYk91sIKDW2FCS5cb7ukXhWOznDItBrtr/jx+LCnEdYFwTGZuVEZ/vKt8KR7Y7+bGgAzQXNqQcxCEyQ==}
-    engines: {node: '>=22.12.0 <=25.*'}
+  '@anolilab/prettier-config@11.0.1':
+    resolution: {integrity: sha512-QkWQmnTacO4U8XS9Jq4KKeXYH6BTofmzu1Q4DYAtF+EjTr4ugrcjVpGlNeyQC9MfZV0nXAY7FQm/mJnUG+z93g==}
+    engines: {node: '>=22.12.0 <=26.*'}
     hasBin: true
     peerDependencies:
-      prettier: 3.9.10
+      prettier: 3.10.3
 
-  '@anolilab/textlint-config@14.0.0':
-    resolution: {integrity: sha512-v1hI8eXTmD9xh0L1/XajNrt9JLDhL8b3sFbGRWwmFQuy1b9zdMv4MVObkMj5biSVLd9Get6OY3Sun1NHQn5QjA==}
-    engines: {node: '>=22.12.0 <=25.*'}
+  '@anolilab/textlint-config@14.0.1':
+    resolution: {integrity: sha512-52QZZ6WFSUw6v6/2zmzPTLDVhbZKbyV4RtgiZYjmjWNUm+vFSBo3kx8/H2icMTGrHIyuwgaYrj4Q7X37BxvbMQ==}
+    engines: {node: '>=22.12.0 <=26.*'}
     hasBin: true
     peerDependencies:
-      textlint: 15.8.0
+      textlint: 16.2.0
 
   '@antfu/install-pkg@2.1.0':
     resolution: {integrity: sha512-sdg9NxU3zR4Mnawfbc/x6GB5Wf17WYud5qOuEuxXjaKpYpMkISSJEjItGebXJ2bQ4DIcly4NYH23mtkGJjvKUw==}
@@ -1082,6 +1082,9 @@ packages:
   '@textlint/ast-node-types@16.1.4':
     resolution: {integrity: sha512-9yH09GTDRxyzjzMsOLVImAZWvM0l5QKuF3t4jMhhz8UJ5DQiRBKE1I3YSlbK8l2FduPMBkyZ+SMrl2IZNO+nMQ==}
 
+  '@textlint/ast-node-types@16.2.0':
+    resolution: {integrity: sha512-SOkoIGK/JHX76CE9QbOubbiVJyFtgM/iMdPhlXVkv9q6f5nClULZ3MLC/Zinp7nwFHy1WLDGNQcLoE+n8dXxNw==}
+
   '@textlint/ast-node-types@4.4.3':
     resolution: {integrity: sha512-qi2jjgO6Tn3KNPGnm6B7p6QTEPvY95NFsIAaJuwbulur8iJUEenp1OnoUfiDaC/g2WPPEFkcfXpmnu8XEMFo2A==}
 
@@ -1165,11 +1168,11 @@ packages:
   '@textlint/types@12.6.1':
     resolution: {integrity: sha512-t1SZYahu2olnF8MUhlP6qDIEDyl7WmyIaBYxQdE2qU6xUkZWXS2zIxoAT/pVgvFCzDw3KO5HhIYGVeWRp90dTg==}
 
-  '@textlint/types@15.8.0':
-    resolution: {integrity: sha512-Anhc6y5736YIsvqae0U6k0YmB2M/QVHkEeOv2aydAn/WIkdI69dCOiDbe3/+RagS3qstFTSFWJzNRA2lUjv19w==}
-
   '@textlint/types@16.1.4':
     resolution: {integrity: sha512-j2SC12/LpkI1N1P5aSgz0D/s+29iIknUXyq7iotbD+Yfc/T7usiyeO6NlgkrhuEGguHlq3J7CBJtXl/STWQBBA==}
+
+  '@textlint/types@16.2.0':
+    resolution: {integrity: sha512-KPnxoNKS74oQ2OEi05d6G7gpw+iodOwbT8DaVNr+X68SncK4cWKJHtqyegbjxxcJulxN2RIRt8kqBmGAMlGmzA==}
 
   '@textlint/utils@12.6.1':
     resolution: {integrity: sha512-HJkqYXT2FAAHDM5XLFpQLF/CEdm8c2ltMeKmPBSSty1VfPXQMi8tGPT1b58b8KWh6dVmi7w0YYB7NrquuzXOKA==}
@@ -1387,28 +1390,6 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@visulima/fs@7.0.0':
-    resolution: {integrity: sha512-6XPkHW+d4t8jZjXl7a9r7DjvoMPjbzVbQVklmHQmvDYaSAYX5jEpBrAL4ZpuS9voSw2Mfzj8cccaZuGcMZYkyA==}
-    engines: {node: ^22.14.0 || >=24.10.0}
-    os: [darwin, linux, win32]
-    peerDependencies:
-      '@visulima/yaml': 2.0.0
-      ini: ^7.0.0
-      json5: ^2.2.3
-      jsonc-parser: ^3.3.1
-      smol-toml: ^1.8.1
-    peerDependenciesMeta:
-      '@visulima/yaml':
-        optional: true
-      ini:
-        optional: true
-      json5:
-        optional: true
-      jsonc-parser:
-        optional: true
-      smol-toml:
-        optional: true
-
   '@visulima/fs@7.0.3':
     resolution: {integrity: sha512-G6g1xPiLenilFA5npS9HhY58yVI9wFNCiCNlnjmU73+/K9gH5GuDRNNEz4vIa1bqHjl8hm4EX90KBlo2k6eyXw==}
     engines: {node: ^22.14.0 || >=24.10.0}
@@ -1433,16 +1414,6 @@ packages:
 
   '@visulima/package@6.0.3':
     resolution: {integrity: sha512-twocd1uyEj5LYlQZ3M+0aiCKLG7VWKuYraTvDabD02FYcNCOMo39219ymoAkOQmHiubRz66JlBMzmV7E9uXWgQ==}
-    engines: {node: ^22.14.0 || >=24.10.0}
-    os: [darwin, linux, win32]
-
-  '@visulima/path@3.1.0':
-    resolution: {integrity: sha512-vCncF9YVP4zf+GKPRx7PTyxtivlUqJP22jWFcFpLhrM8raGX+WckNQWV/uxeOpfkEWN363zBi9TWcc5XQLcagw==}
-    engines: {node: ^22.14.0 || >=24.10.0}
-    os: [darwin, linux, win32]
-
-  '@visulima/path@5.0.0':
-    resolution: {integrity: sha512-4OBtMLJYmAWPHMxqpC2yijvdq1DLyX8aiG5H/qQLBHaeh7H2vCDGamXGA3hi9zvcA7NULAXpgLjQIHHgt5p1eQ==}
     engines: {node: ^22.14.0 || >=24.10.0}
     os: [darwin, linux, win32]
 
@@ -2090,6 +2061,10 @@ packages:
   detect-indent@7.0.2:
     resolution: {integrity: sha512-y+8xyqdGLL+6sh0tVeHcfP/QDd8gUgbasolJJpY7NgeQGSZ739bDtSiaiDgtoicy+mtYB81dKLxO9xRhCyIB3A==}
     engines: {node: '>=12.20'}
+
+  detect-indent@8.0.0:
+    resolution: {integrity: sha512-HlWK0LJsJgrcP7DRpdg4mSOIIOdmPKMBOWlY0fzdcOsGs7DyMgxSwQyshf3ULxaX9te++IFCIVxQKSTL88zQOg==}
+    engines: {node: '>=22'}
 
   detect-libc@2.1.2:
     resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
@@ -5010,6 +4985,10 @@ packages:
     resolution: {integrity: sha512-NoSdpq/WEiAg5sjmBkmV/hfxv6HJH4NqPNrqjtSO5CwRmpsDfaf4begxW34KdJykH/l1yHtwBWQkCRdoXO8mPA==}
     engines: {node: '>=20'}
 
+  type-fest@6.0.3:
+    resolution: {integrity: sha512-MOJXegkac3h+sWdVb6VY/ACclsa71z3BprNpedGV8ljIzYCo+LRWgyIkWhidKNoiNJOb6kUds1pNCyzQ2p6hJQ==}
+    engines: {node: '>=22'}
+
   typed-array-buffer@1.0.3:
     resolution: {integrity: sha512-nAYYwfY3qnzX30IkA6AQZjVbtK6duGontcQm1WSG1MD94YLqK0515GNApXkoxKOWMusVssAHWLh9SeaoefYFGw==}
     engines: {node: '>= 0.4'}
@@ -5481,10 +5460,6 @@ packages:
     resolution: {integrity: sha512-7dSzzRQ++CKnNI/krKnYRV7JKKPUXMEh61soaHKg9mrWEhzFWhFnxPxGl+69cD1Ou63C13NUPCnmIcrvqCuM6w==}
     engines: {node: '>=12'}
 
-  yargs@18.2.0:
-    resolution: {integrity: sha512-9OpKOLeaoNFecEp7P6iYbzze/5CqWoH7N3SMs/6y1XF4nMvFMspEGZzJ6uFi9MmQwXhyzqYoSEKO3tvA3Z/o2w==}
-    engines: {node: ^20.19.0 || ^22.12.0 || >=23}
-
   yargs@18.2.1:
     resolution: {integrity: sha512-0jkW1G4tKoGBS83KX29iv8yjnnfWi2mpl/llURSvX+ldzzowcb7yfhGNWtoInymcYjRSqh1n/ZfcuJZoc/fZfQ==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=23}
@@ -5542,13 +5517,13 @@ snapshots:
       - conventional-commits-parser
       - typescript
 
-  '@anolilab/lint-staged-config@14.0.0(@visulima/yaml@2.0.0)(husky@9.1.7)(json5@2.2.3)(jsonc-parser@3.3.1)(lint-staged@17.7.1)(prettier@3.10.3)(secretlint@15.1.0(supports-color@9.4.0))(smol-toml@1.9.0)(vitest@5.1.2(@opentelemetry/api@1.9.1)(@types/node@24.19.5)(vite@8.4.5(@types/node@24.19.5)(jiti@2.7.0)(yaml@2.9.1)))':
+  '@anolilab/lint-staged-config@14.0.1(@visulima/yaml@2.0.0)(husky@9.1.7)(json5@2.2.3)(jsonc-parser@3.3.1)(lint-staged@17.7.1)(prettier@3.10.3)(secretlint@15.1.0(supports-color@9.4.0))(smol-toml@1.9.0)(vitest@5.1.2(@opentelemetry/api@1.9.1)(@types/node@24.19.5)(vite@8.4.5(@types/node@24.19.5)(jiti@2.7.0)(yaml@2.9.1)))':
     dependencies:
-      '@visulima/fs': 7.0.0(@visulima/yaml@2.0.0)(json5@2.2.3)(jsonc-parser@3.3.1)(smol-toml@1.9.0)
+      '@visulima/fs': 7.0.3(@visulima/yaml@2.0.0)(json5@2.2.3)(jsonc-parser@3.3.1)(smol-toml@1.9.0)
       '@visulima/package': 6.0.3(jsonc-parser@3.3.1)(smol-toml@1.9.0)
       husky: 9.1.7
       shell-quote: 1.12.0
-      type-fest: 5.10.0
+      type-fest: 6.0.3
     optionalDependencies:
       lint-staged: 17.7.1
       prettier: 3.10.3
@@ -5561,14 +5536,14 @@ snapshots:
       - jsonc-parser
       - smol-toml
 
-  '@anolilab/multi-semantic-release@4.6.7(@visulima/yaml@2.0.0)(json5@2.2.3)(jsonc-parser@3.3.1)(semantic-release@26.0.3(supports-color@9.4.0))(smol-toml@1.9.0)(supports-color@9.4.0)':
+  '@anolilab/multi-semantic-release@4.7.0(@visulima/yaml@2.0.0)(json5@2.2.3)(jsonc-parser@3.3.1)(semantic-release@26.0.3(supports-color@9.4.0))(smol-toml@1.9.0)(supports-color@9.4.0)':
     dependencies:
       '@semrel-extra/topo': 1.14.2
       '@visulima/fs': 7.0.3(@visulima/yaml@2.0.0)(json5@2.2.3)(jsonc-parser@3.3.1)(smol-toml@1.9.0)
-      '@visulima/path': 3.1.0
+      '@visulima/path': 5.0.1
       cosmiconfig: 10.0.1
       debug: 4.4.3(supports-color@9.4.0)
-      detect-indent: 7.0.2
+      detect-indent: 8.0.0
       execa: 10.2.1
       git-log-parser: 1.2.1
       lodash-es: 4.18.1
@@ -5578,7 +5553,7 @@ snapshots:
       signale: 1.4.0
       stream-buffers: 3.0.3
       yaml: 2.9.1
-      yargs: 18.2.0
+      yargs: 18.2.1
     transitivePeerDependencies:
       - '@visulima/yaml'
       - ini
@@ -5587,17 +5562,17 @@ snapshots:
       - smol-toml
       - supports-color
 
-  '@anolilab/prettier-config@11.0.0(prettier@3.10.3)':
+  '@anolilab/prettier-config@11.0.1(prettier@3.10.3)':
     dependencies:
       prettier: 3.10.3
 
-  '@anolilab/textlint-config@14.0.0(supports-color@9.4.0)(textlint@16.1.4(supports-color@9.4.0))':
+  '@anolilab/textlint-config@14.0.1(supports-color@9.4.0)(textlint@16.1.4(supports-color@9.4.0))':
     dependencies:
       '@textlint-rule/textlint-rule-no-invalid-control-character': 3.0.0
       '@textlint-rule/textlint-rule-no-unmatched-pair': 2.0.4
       '@textlint-rule/textlint-rule-preset-google': 0.1.2
-      '@textlint/ast-node-types': 15.8.0
-      '@textlint/types': 15.8.0
+      '@textlint/ast-node-types': 16.2.0
+      '@textlint/types': 16.2.0
       textlint: 16.1.4(supports-color@9.4.0)
       textlint-filter-rule-comments: 1.3.0
       textlint-rule-abbr-within-parentheses: 1.0.2
@@ -6471,6 +6446,8 @@ snapshots:
 
   '@textlint/ast-node-types@16.1.4': {}
 
+  '@textlint/ast-node-types@16.2.0': {}
+
   '@textlint/ast-node-types@4.4.3': {}
 
   '@textlint/ast-tester@12.6.1(supports-color@9.4.0)':
@@ -6638,13 +6615,13 @@ snapshots:
     dependencies:
       '@textlint/ast-node-types': 12.6.1
 
-  '@textlint/types@15.8.0':
-    dependencies:
-      '@textlint/ast-node-types': 15.8.0
-
   '@textlint/types@16.1.4':
     dependencies:
       '@textlint/ast-node-types': 16.1.4
+
+  '@textlint/types@16.2.0':
+    dependencies:
+      '@textlint/ast-node-types': 16.2.0
 
   '@textlint/utils@12.6.1': {}
 
@@ -6800,15 +6777,6 @@ snapshots:
   '@typescript/typescript-win32-x64@7.1.2':
     optional: true
 
-  '@visulima/fs@7.0.0(@visulima/yaml@2.0.0)(json5@2.2.3)(jsonc-parser@3.3.1)(smol-toml@1.9.0)':
-    dependencies:
-      '@visulima/path': 5.0.0
-    optionalDependencies:
-      '@visulima/yaml': 2.0.0
-      json5: 2.2.3
-      jsonc-parser: 3.3.1
-      smol-toml: 1.9.0
-
   '@visulima/fs@7.0.3(@visulima/yaml@2.0.0)(json5@2.2.3)(jsonc-parser@3.3.1)(smol-toml@1.9.0)':
     dependencies:
       '@visulima/path': 5.0.1
@@ -6830,10 +6798,6 @@ snapshots:
       - ini
       - jsonc-parser
       - smol-toml
-
-  '@visulima/path@3.1.0': {}
-
-  '@visulima/path@5.0.0': {}
 
   '@visulima/path@5.0.1': {}
 
@@ -7492,6 +7456,8 @@ snapshots:
   detect-indent@6.1.0: {}
 
   detect-indent@7.0.2: {}
+
+  detect-indent@8.0.0: {}
 
   detect-libc@2.1.2: {}
 
@@ -11055,6 +11021,10 @@ snapshots:
     dependencies:
       tagged-tag: 1.0.0
 
+  type-fest@6.0.3:
+    dependencies:
+      tagged-tag: 1.0.0
+
   typed-array-buffer@1.0.3:
     dependencies:
       call-bound: 1.0.4
@@ -11637,15 +11607,6 @@ snapshots:
       string-width: 4.2.3
       y18n: 5.0.8
       yargs-parser: 21.1.1
-
-  yargs@18.2.0:
-    dependencies:
-      cliui: 9.0.1
-      escalade: 3.2.0
-      get-caller-file: 2.0.5
-      string-width: 8.3.0
-      y18n: 5.0.8
-      yargs-parser: 22.0.1
 
   yargs@18.2.1:
     dependencies:
